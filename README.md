@@ -17,7 +17,7 @@
 
 - **Web:** [grafia.garden](https://grafia.garden)
 - **Android:** [**Download Grafia Notes on Google Play**](https://play.google.com/store/apps/details?id=garden.grafia.app)
-- **Windows:** [**Download Grafia Notes 1.2.7 (x64)**](https://github.com/grafia-app/grafia-releases/releases/download/v1.2.7/Grafia.Notes_1.2.7_x64-setup.exe)
+- **Windows:** [**Download Grafia Notes 1.2.8 (x64)**](https://github.com/grafia-app/grafia-releases/releases/download/v1.2.8/Grafia.Notes_1.2.8_x64-setup.exe)
 - **Linux / macOS / iOS:** Coming Soon
 
 > ⚙️ **Grafia&nbsp;Local** _(separate app — offline AI engine, not the notes app)_ — run models on your own machine: [**Download 1.0.9 (Windows x64)**](https://github.com/grafia-app/grafia-releases/releases/download/local-v1.0.9/Grafia.Local_1.0.9_x64-setup.exe) · [guide](https://grafia.garden/local).
