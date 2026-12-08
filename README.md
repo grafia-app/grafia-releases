@@ -20,11 +20,11 @@
 - **Windows:** [**Download Grafia Notes 1.2.9 (x64)**](https://github.com/grafia-app/grafia-releases/releases/download/v1.2.9/Grafia.Notes_1.2.9_x64-setup.exe)
 - **Linux / macOS / iOS:** Coming Soon
 
-> ⚙️ **Grafia&nbsp;Local** _(separate app — offline AI engine, not the notes app)_ — run models on your own machine: [**Download 1.0.9 (Windows x64)**](https://github.com/grafia-app/grafia-releases/releases/download/local-v1.0.9/Grafia.Local_1.0.9_x64-setup.exe) · [guide](https://grafia-app.github.io/grafia-releases/local).
+> ⚙️ **Grafia&nbsp;Local** _(separate app — offline AI engine, not the notes app)_ — run models on your own machine: [**Download 1.0.10 (Windows x64)**](https://github.com/grafia-app/grafia-releases/releases/download/local-v1.0.10/Grafia.Local_1.0.10_x64-setup.exe) · [guide](https://grafia-app.github.io/grafia-releases/local).
 
-> 🎹 **Grafia&nbsp;Piano** _(separate app — piano studio, not the notes app)_: [**Download 1.1.1 (Windows x64)**](https://github.com/grafia-app/grafia-releases/releases/download/piano-v1.1.1/Grafia_Piano_1.1.1_x64-setup.exe) · [**Android APK 1.1.1**](https://github.com/grafia-app/grafia-releases/releases/download/piano-v1.1.1/Grafia_Piano_1.1.1_android.apk) · [**Classic pieces (MusicXML)**](https://github.com/grafia-app/grafia-releases/releases/download/piano-content-v1/grafia-piano-clasicos-v1.zip).
+> 🎹 **Grafia&nbsp;Piano** _(separate app — piano studio, not the notes app)_: [**Download 1.1.2 (Windows x64)**](https://github.com/grafia-app/grafia-releases/releases/download/piano-v1.1.2/Grafia_Piano_1.1.2_x64-setup.exe) · [**Android APK 1.1.2**](https://github.com/grafia-app/grafia-releases/releases/download/piano-v1.1.2/Grafia_Piano_1.1.2_android.apk) · [**Classic pieces (MusicXML)**](https://github.com/grafia-app/grafia-releases/releases/download/piano-content-v1/grafia-piano-clasicos-v1.zip).
 
-> 🎤 **Grafia&nbsp;Vocals** _(separate app — local singing practice, not the notes app)_: [**Download 0.4.2 (Windows x64)**](https://github.com/grafia-app/grafia-releases/releases/download/vocals-v0.4.2/Grafia.Vocals_0.4.2_x64-setup.exe) · [**Android APK 0.4.2**](https://github.com/grafia-app/grafia-releases/releases/download/vocals-v0.4.2/Grafia.Vocals_0.4.2_android.apk).
+> 🎤 **Grafia&nbsp;Vocals** _(separate app — local singing practice, not the notes app)_: [**Download 0.4.3 (Windows x64)**](https://github.com/grafia-app/grafia-releases/releases/download/vocals-v0.4.3/Grafia.Vocals_0.4.3_x64-setup.exe) · [**Android APK 0.4.3**](https://github.com/grafia-app/grafia-releases/releases/download/vocals-v0.4.3/Grafia.Vocals_0.4.3_android.apk).
 
 ---
 
