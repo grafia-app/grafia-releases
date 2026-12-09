@@ -79,8 +79,16 @@ Each app is independent: install only the ones you want. Apps installed on Windo
 
 <br />
 
-- **Karaoke** — Sing over your own songs with a MIDI guide melody and lyrics. Record your takes and listen back.
+- **Karaoke** — Sing over your own songs with a MIDI guide melody and lyrics.
 - **Scales & intervals** — With a live tuner that shows how in tune you are.
+
+<div align="center">
+  <img src="./images/vocals-takes.webp" alt="Grafia Vocals — A recorded take: your voice over the MIDI guide, note by note" width="100%">
+</div>
+
+<br />
+
+- **Review your takes** — See your voice drawn over the MIDI guide, note by note: what was in tune, sharp or flat, and how you entered and ended each note.
 - **Routines, warm-up and today's session** — A guided practice in a single run.
 - **Progress checks and diary** — See how your in-tune range changes over time. Everything stays on your device.
 
