@@ -17,7 +17,7 @@
 
 | App | What it is | Windows | Android | Guide |
 |---|---|---|---|---|
-| 📝 **Grafia Notes** | Creative notes, boards and AI | [**1.2.9 (x64)**](https://github.com/grafia-app/grafia-releases/releases/download/v1.2.9/Grafia.Notes_1.2.9_x64-setup.exe) | [**Google Play**](https://play.google.com/store/apps/details?id=garden.grafia.app) | [Manual](https://grafia-app.github.io/grafia-releases/manual/notes/) |
+| 📝 **Grafia Notes** | Creative notes, boards and AI | [**1.2.10 (x64)**](https://github.com/grafia-app/grafia-releases/releases/download/v1.2.10/Grafia.Notes_1.2.10_x64-setup.exe) | [**Google Play**](https://play.google.com/store/apps/details?id=garden.grafia.app) | [Manual](https://grafia-app.github.io/grafia-releases/manual/notes/) |
 | 🎹 **Grafia Piano** | Learn piano with MIDI | [**1.1.3 (x64)**](https://github.com/grafia-app/grafia-releases/releases/download/piano-v1.1.3/Grafia_Piano_1.1.3_x64-setup.exe) | [**APK 1.1.3**](https://github.com/grafia-app/grafia-releases/releases/download/piano-v1.1.3/Grafia_Piano_1.1.3_android.apk) | [Manual](https://grafia-app.github.io/grafia-releases/manual/piano/) |
 | 🎤 **Grafia Vocals** | Singing practice | [**0.4.4 (x64)**](https://github.com/grafia-app/grafia-releases/releases/download/vocals-v0.4.4/Grafia.Vocals_0.4.4_x64-setup.exe) | [**APK 0.4.4**](https://github.com/grafia-app/grafia-releases/releases/download/vocals-v0.4.4/Grafia.Vocals_0.4.4_android.apk) | [Manual](https://grafia-app.github.io/grafia-releases/manual/vocals/) |
 | ⚙️ **Grafia Local** | Offline AI engine | [**1.0.11 (x64)**](https://github.com/grafia-app/grafia-releases/releases/download/local-v1.0.11/Grafia.Local_1.0.11_x64-setup.exe) | — | [Manual](https://grafia-app.github.io/grafia-releases/manual/local/) |
