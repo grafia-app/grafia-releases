@@ -1,0 +1,51 @@
+# Grafia Notes
+
+> The Right Brain Workspace. Capture chaos, cultivate genius.
+
+Grafia Notes is a local-first creative workspace for capturing and connecting ideas across text, audio, video, images, and drawings. All data lives on your device first. Privacy is default. No accounts. Optional sync between devices through your own Google Drive or WebDAV server (Nextcloud, ownCloud, NAS), on desktop and Android.
+
+## What Makes Grafia Different
+
+- **Local-first**: notes live on your device, not servers. Works fully offline.
+- **Privacy by design**: no tracking, no data mining. You own your data.
+- **AI without compromise**: use your own API keys (Gemini, OpenAI, Anthropic, and more) or run models 100% locally with Grafia Local or Ollama — local models keep your notes on your machine.
+- **Multi-format capture**: text, audio, video, images, drawings, canvases — all in one place.
+- **Agent mode**: ask the AI chat to organize your notes, folders and boards, or draft notes and simple drawings. It only acts when you ask, never deletes anything, and "Undo all" reverts its changes (except on notes you edited or locked afterwards).
+- **Network thinking**: knowledge graph and spatial boards reveal connections you didn't know existed.
+- **Hypnagogia mode**: capture ideas between wakefulness and sleep with zero-friction voice recording on an OLED-black interface.
+
+## Platforms
+
+- Desktop: Windows (.exe)
+- Mobile: Android (Google Play)
+- Downloads: https://grafia-app.github.io/grafia-releases/downloads
+
+## Pages
+
+- [Grafia Garden (home of the ecosystem)](https://grafia-app.github.io/grafia-releases/)
+- [Grafia Notes](https://grafia-app.github.io/grafia-releases/notes)
+- [Features](https://grafia-app.github.io/grafia-releases/notes/features)
+- [Manifesto](https://grafia-app.github.io/grafia-releases/manifesto)
+- [Downloads](https://grafia-app.github.io/grafia-releases/downloads)
+- [Manuals (one per app)](https://grafia-app.github.io/grafia-releases/manual)
+- [Grafia Notes manual](https://grafia-app.github.io/grafia-releases/manual/notes)
+- [AI Guide (Grafia Notes)](https://grafia-app.github.io/grafia-releases/manual/notes/ai-guide)
+- [Grafia Piano manual](https://grafia-app.github.io/grafia-releases/manual/piano)
+- [Grafia Vocals manual](https://grafia-app.github.io/grafia-releases/manual/vocals)
+- [Grafia Local guide](https://grafia-app.github.io/grafia-releases/manual/local)
+- [Grafia Piano](https://grafia-app.github.io/grafia-releases/piano): learn piano with your MIDI keyboard
+- [Grafia Vocals](https://grafia-app.github.io/grafia-releases/vocals): singing practice, 100% local
+- [Grafia Local](https://grafia-app.github.io/grafia-releases/local): free local AI engine for Windows
+- [Academy](https://grafia-app.github.io/grafia-releases/academy): free courses, including the piano course
+- [Creativity Resources](https://grafia-app.github.io/grafia-releases/creativity)
+- [Privacy Policy](https://grafia-app.github.io/grafia-releases/privacy)
+- [Terms of Service](https://grafia-app.github.io/grafia-releases/terms)
+- [Legal Notice](https://grafia-app.github.io/grafia-releases/legal-notice)
+
+## Optional
+
+- [Full documentation for LLMs](https://grafia-app.github.io/grafia-releases/llms-full.txt)
+
+## Contact
+
+- Contact: https://github.com/grafia-app/grafia-releases/issues

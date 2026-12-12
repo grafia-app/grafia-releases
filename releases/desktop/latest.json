@@ -1,0 +1,11 @@
+{
+    "version": "1.2.10",
+    "notes": "Actualizaciones de seguridad en las dependencias y mantenimiento interno.",
+    "pub_date": "2026-12-12T15:49:12Z",
+    "platforms": {
+        "windows-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURnVzZWY5aGMvSWdJbTdIQXViVmhidFRpMXNoUjVwWFdkK0dGb25UbUdHSndVbm5OaWVxdjdpRjhCYVVEU0VaQk5hanRkU2g1OE12TXNSS3ZkWUJGNG0xcUxaZVZZK1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkwNTA3CWZpbGU6R3JhZmlhIE5vdGVzXzEuMi4xMF94NjQtc2V0dXAubnNpcy56aXAJdmVyc2lvbjoxLjIuMTAKdVZKTUszMTNuZFYvS04zRU1NWXkvK3BZbWdTanNvdnh4T0hZMU9LTVBXTDlQZE96ekNxMnYySXY3YVZJcEwrd2NZYWlTNERSUFg0MzJxMmd1QUNxQWc9PQo=",
+            "url": "https://github.com/grafia-app/grafia-releases/releases/download/v1.2.10/Grafia.Notes_1.2.10_x64-setup.nsis.zip"
+        }
+    }
+}

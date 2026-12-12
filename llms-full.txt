@@ -1,0 +1,165 @@
+# Grafia Notes — Full Documentation for LLMs
+
+> The Right Brain Workspace. Capture chaos, cultivate genius.
+
+Grafia Notes is a local-first creative workspace designed for capturing and connecting ideas across multiple media: text, audio, video, images, and drawings. It prioritizes user sovereignty — all data is stored locally first on your device, with no accounts and optional sync between devices through the user's own Google Drive or WebDAV server (Nextcloud, ownCloud, NAS).
+
+---
+
+## Philosophy
+
+Grafia is built on five core principles:
+
+1. **Capture first, structure later.** Generation and organization are distinct brain processes. Grafia protects your divergent thinking phase by removing friction between idea and capture.
+2. **Privacy breeds honesty.** True creativity requires a safe space free from judgment. Local-first architecture ensures raw, unfiltered thoughts stay private by default.
+3. **Minimal friction, maximum retention.** The "Aha!" moment is fragile. Grafia reduces interaction cost to near zero — one tap, one voice command, one sketch.
+4. **Emergent intelligence.** Knowledge is a web, not a list. Associations and connections emerge naturally through network thinking, like the brain itself.
+5. **Active synthesis and cultivation.** A captured idea is merely an embryo. True innovation emerges through deliberate synthesis and iterative reflection.
+
+---
+
+## Target Audience
+
+- Writers catching plot twists at 4 AM
+- Musicians humming melodies in the subway
+- Entrepreneurs connecting dots in chaotic markets
+- Visual thinkers who sketch through complex problems
+- Researchers building knowledge networks
+- Anyone who refuses to let brilliant sparks vanish because the system was too slow
+
+---
+
+## Features (11 Core Tools)
+
+### 1. Frictionless Text
+Markdown editor with block-based segments. Write without friction. Rich formatting, code blocks, math, and embeds.
+
+### 2. Audio Recording
+Capture ideas in high-efficiency audio. Local transcription with Whisper WASM (runs in-browser, no cloud). Supports 99 languages.
+
+### 3. Image Capture
+Instant visual capture from camera or file. Compression and optimization built in.
+
+### 4. Video Logging
+Capture video without complications. Lightweight recording integrated into notes.
+
+### 5. Knowledge Graph
+Your brain, visualized. An interactive network graph that reveals connections between notes you didn't know existed. Nodes are notes, edges are relationships (wiki-links, shared tags, AI-discovered connections).
+
+### 6. The Board
+Order from chaos. A free-form spatial canvas to group, organize, and make visual sense of your ideas. Multiple boards per note. Drag-and-drop note cards.
+
+### 7. The Infinite Canvas
+Express creativity without limits. An infinite drawing canvas for sketching, designing, and projecting ideas visually.
+
+### 8. Hypnagogia Mode
+Capture ideas between wakefulness and sleep. Based on scientific research about the N1 phase (pre-sleep hypnagogic state). OLED-black interface to preserve melatonin production. Zero-friction voice recording. Designed for capturing subconscious ideas that surface at the edge of sleep.
+
+### 9. The Incubator
+Let it cook. Send drafts to the incubator and let them resurface when they're ready. Time-based resurfacing for deliberate creative reflection.
+
+### 10. AI Context
+Your second brain. Analyzes your notes to find hidden connections, suggest tags, summarize content, and answer complex questions with full context from your note library. Supports Deep Research (multi-step autonomous reasoning) and Agent mode (see below).
+
+### 11. Idea Chronology
+Visual timeline of your idea's evolution. Track how thoughts develop over time.
+
+---
+
+## AI Philosophy
+
+Grafia's AI is a **Relational Engine**, not a content mill. It is designed to:
+
+- Find non-obvious connections between your ideas
+- Surface patterns across your note library
+- Suggest tags and relationships you might have missed
+- Answer questions using your own notes as context
+- Help you think, not think for you
+
+**Intentional friction**: the AI augments your cognition but you maintain cognitive ownership. It never writes for you unless you explicitly ask.
+
+### Agent Mode
+
+In Agent mode the AI chat acts on your library when you ask it to: it can search and read notes, create notes or add text to them, rename, tag, move and color them, manage folders, create boards and add notes to them, and draw simple diagrams. It never deletes anything, skips locked notes and notes in the trash, stops after 25 changes per task, and a single "Undo all" reverts its changes, except on notes you edited or locked afterwards, which it leaves as they are. What the agent reads is sent to your AI provider; use Grafia Local or Ollama to keep it on your machine.
+
+### AI Flexibility (BYOK Model)
+
+Users can choose their AI provider:
+
+- **No AI**: Maximum privacy, 100% local
+- **Local models**: Grafia Local, Ollama, LM Studio — 100% on-device
+- **Own API key**: Gemini, OpenAI, Anthropic, Grok, or any OpenAI-compatible endpoint
+
+### Semantic Search
+
+On-device semantic search powered by Transformers.js:
+- Model: multilingual-e5-small (384 dimensions)
+- Runs entirely in-browser via WASM
+- No API keys required
+- Supports all 91 languages
+
+---
+
+## Privacy
+
+Grafia offers three levels of privacy, all under user control:
+
+| Level | Description |
+|-------|-------------|
+| **No AI** | Maximum privacy. 100% local, nothing leaves your device. |
+| **Local AI** (Ollama/LM Studio/Grafia Local) | 100% on-device AI processing. |
+| **Own API key** | User chooses provider and accepts their data policy. |
+
+There are no accounts. Optional sync goes to the user's own Google Drive or WebDAV server. Synced notes are not end-to-end encrypted; locking a note encrypts its text with AES-256-GCM (attachments are not encrypted).
+
+---
+
+## Platforms and Downloads
+
+| Platform | Format | Status |
+|----------|--------|--------|
+| Windows | .exe installer (NSIS) | Available |
+| Android | Google Play | Available |
+
+Downloads: https://grafia-app.github.io/grafia-releases/downloads
+
+---
+
+## Tech Stack
+
+- Frontend: React 18 + TypeScript 5.6 + Vite 7
+- Styling: Tailwind CSS 4
+- Desktop: Tauri 2 (Rust)
+- Mobile: Capacitor 8
+- Database: RxDB (local-first, IndexedDB) + optional sync to the user's own Google Drive or WebDAV server
+- i18n: i18next (91 locales)
+- AI inference: the user's own provider (BYOK), local models or Grafia Local + on-device embeddings (Transformers.js)
+- Semantic search: Transformers.js + multilingual-e5-small (on-device)
+- Security: AES-256-GCM encryption at rest, OS keychain integration
+
+---
+
+## Pages
+
+- [Landing](https://grafia-app.github.io/grafia-releases/): Main page with hero, features overview, and call to action.
+- [Features](https://grafia-app.github.io/grafia-releases/notes/features): Detailed showcase of all 11 core tools with visuals.
+- [Manifesto](https://grafia-app.github.io/grafia-releases/manifesto): The five principles behind Grafia's design philosophy.
+- [Downloads](https://grafia-app.github.io/grafia-releases/downloads): Windows and Android downloads for all Grafia Garden apps.
+- [Manuals](https://grafia-app.github.io/grafia-releases/manual): One manual per app (Notes, Piano, Vocals, Local).
+- [Grafia Notes manual](https://grafia-app.github.io/grafia-releases/manual/notes): How to use every feature of Grafia Notes.
+- [Grafia Piano manual](https://grafia-app.github.io/grafia-releases/manual/piano): Install, first steps and features.
+- [Grafia Vocals manual](https://grafia-app.github.io/grafia-releases/manual/vocals): Install, first steps and features.
+- [Grafia Local](https://grafia-app.github.io/grafia-releases/local): Free local AI engine for Windows (OpenAI-compatible API on localhost:11235).
+- [Grafia Local guide](https://grafia-app.github.io/grafia-releases/manual/local): Install, set up and use Grafia Local.
+- [AI Guide (Grafia Notes)](https://grafia-app.github.io/grafia-releases/manual/notes/ai-guide): How to configure and use AI features.
+- [Creativity Resources](https://grafia-app.github.io/grafia-releases/creativity): Curated resources for creative thinking.
+- [Privacy Policy](https://grafia-app.github.io/grafia-releases/privacy): Data handling and privacy commitments.
+- [Terms of Service](https://grafia-app.github.io/grafia-releases/terms): Usage terms.
+- [Legal Notice](https://grafia-app.github.io/grafia-releases/legal-notice): Legal entity information.
+
+---
+
+## Contact
+
+- Contact: https://github.com/grafia-app/grafia-releases/issues
+- Website: https://grafia-app.github.io/grafia-releases

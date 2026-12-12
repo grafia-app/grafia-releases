@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en" class="dark">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/x-icon" href="/grafia-releases/favicon.ico?v=3" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/grafia-releases/brand/favicon-32x32.png?v=3" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/grafia-releases/brand/favicon-16x16.png?v=3" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/grafia-releases/brand/apple-touch-icon.png" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+        <meta name="robots" content="index, follow" />
+
+        <!-- Preconnect to required origins -->
+        <link rel="preconnect" href="https://huggingface.co" crossorigin />
+
+        <!--
+    Content Security Policy (Development / Desktop / Mobile)
+    This meta CSP is intentionally broader than the Cloudflare middleware CSP:
+    - connect-src includes ipc:, localhost, 127.0.0.1 for Tauri IPC and Capacitor dev
+    - connect-src uses https:/wss: wildcards since desktop/mobile don't go through the middleware
+    In production web, the Cloudflare middleware (_middleware.ts) sends a stricter CSP header
+    that overrides this meta tag (HTTP headers take precedence over meta CSP per spec).
+  -->
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="
+    default-src 'self';
+    script-src 'self' 'wasm-unsafe-eval' blob:;
+    style-src 'self' 'unsafe-inline';
+    img-src 'self' blob: data: https: asset: http://asset.localhost;
+    media-src 'self' blob: data: https: asset: http://asset.localhost;
+    font-src 'self';
+    connect-src 'self' ipc: http://ipc.localhost blob: https: wss: http://localhost:* ws://localhost:* http://127.0.0.1:* grafia-storage: http://grafia-storage.localhost asset: http://asset.localhost;
+    worker-src 'self' blob:;
+    frame-src 'self' https://www.youtube.com https://player.vimeo.com https://w.soundcloud.com https://open.spotify.com https://*.bandcamp.com https://www.artstation.com https://www.behance.net https://docs.google.com https://www.mixcloud.com https://embed.music.apple.com https://www.tiktok.com https://platform.twitter.com;
+    object-src 'none';
+    base-uri 'self';
+    form-action 'self';
+  "
+        />
+
+        <!-- Theme Color (always dark for marketing, app manages its own) -->
+        <meta name="theme-color" content="#09090b" />
+
+        <!-- Canonical (updated dynamically per route by useDocumentMeta) -->
+        <link rel="canonical" href="https://grafia-app.github.io/grafia-releases/academy/piano" />
+
+        <!-- SEO -->
+        <meta
+            name="description"
+            content="Learn piano at your own pace with real-time MIDI feedback, interactive scores, and guided lessons. Free, on Grafia Garden."
+        />
+        <meta
+            name="keywords"
+            content="notes, creativity, local-first, offline, audio, video, writing, ideas, second brain, productivity, minimalism, thoughts, network thinking"
+        />
+        <meta name="author" content="Grafia" />
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Grafia" />
+        <meta property="og:locale" content="en_US" />
+        <meta property="og:url" content="https://grafia-app.github.io/grafia-releases/academy/piano" />
+        <meta property="og:title" content="Piano course - Grafia Academy" />
+        <meta
+            property="og:description"
+            content="Learn piano at your own pace with real-time MIDI feedback, interactive scores, and guided lessons. Free, on Grafia Garden."
+        />
+        <meta property="og:image" content="https://grafia-app.github.io/grafia-releases/images/og-image.png" />
+
+        <!-- Twitter -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:url" content="https://grafia-app.github.io/grafia-releases/academy/piano" />
+        <meta name="twitter:title" content="Piano course - Grafia Academy" />
+        <meta
+            name="twitter:description"
+            content="Learn piano at your own pace with real-time MIDI feedback, interactive scores, and guided lessons. Free, on Grafia Garden."
+        />
+        <meta name="twitter:image" content="https://grafia-app.github.io/grafia-releases/images/og-image.png" />
+
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                "name": "Grafia Notes",
+                "applicationCategory": "ProductivityApplication",
+                "operatingSystem": "Windows, Android",
+                "url": "https://grafia-app.github.io/grafia-releases",
+                "applicationSubCategory": "CreativityApplication",
+                "offers": [
+                    {
+                        "@type": "Offer",
+                        "name": "Grafia Notes",
+                        "price": "0",
+                        "priceCurrency": "EUR",
+                        "description": "Free, no account needed"
+                    }
+                ],
+                "description": "The Right Brain Workspace. Capture chaos, cultivate genius. A local-first creative tool for text, audio, image, video, and canvas.",
+                "image": "https://grafia-app.github.io/grafia-releases/images/og-image.png",
+                "screenshot": "https://grafia-app.github.io/grafia-releases/images/og-image.png",
+                "author": {
+                    "@type": "Organization",
+                    "name": "Grafia",
+                    "url": "https://grafia-app.github.io/grafia-releases"
+                }
+            }
+        </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Organization",
+                "name": "Grafia",
+                "url": "https://grafia-app.github.io/grafia-releases",
+                "logo": "https://grafia-app.github.io/grafia-releases/brand/logo-garden-dark.webp",
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "url": "https://github.com/grafia-app/grafia-releases/issues",
+                    "contactType": "customer support"
+                }
+            }
+        </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Is Grafia Notes secure? Where is my data?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Grafia Notes is built on a local-first architecture. Your notes, sketches, and ideas live directly on your device, not on our servers. Optional sync goes to your own Google Drive or WebDAV server (Nextcloud, ownCloud, NAS). You remain the sole owner of your data."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What AI models can I use with Grafia Notes?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Grafia Notes follows a BYOK (Bring Your Own Key) model. Supported cloud providers: Gemini, OpenAI, Anthropic, Grok (xAI), and any OpenAI-compatible API. Local-first: Grafia Local, Ollama and LM Studio. Your API keys stay encrypted on your device."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Does Grafia Notes work offline?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Grafia Notes is a fully functional offline tool. Capture, search, and navigate your entire archive without internet. If you sync your devices through your own Google Drive or WebDAV server, changes catch up when you reconnect."
+                        }
+                    }
+                ]
+            }
+        </script>
+        <title>Piano course - Grafia Academy</title>
+        <!-- Polyfill: lodash-es global detection fails in strict ESM (Android WebView) -->
+        <script src="/grafia-releases/js/polyfill-global.js"></script>
+      <script type="module" src="/grafia-releases/assets/index-BP28fCRw.js"></script>
+      <link rel="modulepreload" href="/grafia-releases/assets/vendor-react-CWCYi7U0.js">
+      <link rel="modulepreload" href="/grafia-releases/assets/vendor-i18n-Bu28bFjk.js">
+      <link rel="modulepreload" href="/grafia-releases/assets/vendor-icons-BvRIzLgo.js">
+      <link rel="modulepreload" href="/grafia-releases/assets/vendor-rxdb-DAQVtQjn.js">
+      <link rel="stylesheet" crossorigin href="/grafia-releases/assets/index-BjDMfHzq.css">
+    </head>
+
+    <body>
+        <!-- Desktop Splash Screen (fades out when React loads) -->
+        <div
+            id="splash-screen"
+            style="
+                position: fixed;
+                inset: 0;
+                z-index: 9999;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                background: #09090b;
+                transition: opacity 0.5s ease-out;
+            "
+        >
+            <h1
+                style="
+                    font-family:
+                        system-ui,
+                        -apple-system,
+                        sans-serif;
+                    font-size: 2.5rem;
+                    font-weight: 700;
+                    color: #fafafa;
+                    margin: 0 0 16px 0;
+                    letter-spacing: -0.02em;
+                "
+            >
+                Grafia
+            </h1>
+            <img
+                src="/grafia-releases/brand/logo-garden-dark.webp"
+                alt="Grafia"
+                fetchpriority="high"
+                style="width: 120px; height: 120px; margin-bottom: 16px"
+            />
+            <p
+                style="
+                    font-family:
+                        system-ui,
+                        -apple-system,
+                        sans-serif;
+                    font-size: 1rem;
+                    color: #a1a1aa;
+                    margin: 0;
+                    font-style: italic;
+                "
+            >
+                The Right Brain Workspace
+            </p>
+        </div>
+
+        <div id="root"></div>
+
+        <!-- Auto-hide splash when React mounts -->
+        <script src="/grafia-releases/js/splash-hide.js"></script>
+    </body>
+</html>

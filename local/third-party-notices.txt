@@ -1,0 +1,845 @@
+# Third-Party Notices and Licenses
+
+This document lists notices and license information for third-party software used
+by **Grafia Local**. It distinguishes between:
+
+1. **Built and hosted by Grafia** — software that Grafia Local compiles or packages
+   itself and delivers from its own infrastructure. Grafia is the distributor of these
+   components and carries their licenses' obligations. There are two cases:
+   - **bundled in the installer**: the `localai.exe` engine (Grafia's own patched
+     build of LocalAI) and the application itself (see §1);
+   - **hosted in Grafia's release repository** (`grafia-app/grafia-releases`) and
+     downloaded when you install a GPU or Media pack: the image, music and video
+     **backends**, which are Grafia's own builds. Each backend archive ships its own
+     `THIRD_PARTY_NOTICES.md`, and the corresponding source of the bundled FFmpeg
+     (LGPL) is archived in the same release (see §3).
+2. **Downloaded on demand directly from upstream** — the inference engines
+   (llama.cpp, whisper.cpp, Piper, sherpa-onnx), the Piper voices, the Kokoro model and
+   the model weights, which the application fetches *directly from their official
+   sources* (GitHub releases / Hugging Face) when you install a pack. Grafia does
+   **not** re-host or redistribute these; their attributions are provided here for
+   transparency and, where a license requires propagating use restrictions to the end
+   user (e.g. CreativeML-OpenRAIL-M), to satisfy that obligation.
+
+The sections below follow this split: §1 covers what is bundled in the installer, §2
+the components downloaded from upstream, and §3 both the Grafia-hosted backends and the
+model weights downloaded from upstream.
+
+---
+
+## 1. Bundled in the installer (distributed by Grafia Local)
+
+### AI engine
+
+- **LocalAI** (management engine, own patched build): MIT License.
+  Copyright (c) 2023 Ettore Di Giacinto.
+  Source code: <https://github.com/mudler/LocalAI>
+
+This is the **only** native engine binary shipped in the installer. The text/voice
+inference engines (`llama-server`, `whisper-server`, `piper`) and the image/music/video
+backends are **not** bundled — they are downloaded on demand (see §2 and §3).
+
+### Go modules statically linked into the LocalAI binary
+
+`localai.exe` is built with `CGO_ENABLED=0` — a pure-Go, statically-linked binary
+(no C/C++ linked in). The following **426 Go modules** are compiled into it: 416 under
+permissive licenses, 8 under MPL-2.0 (weak copyleft) and 2 with no license declared
+upstream (see below). There is **no GPL or LGPL** code in the binary. This list was
+generated with `go-licenses` over the patched LocalAI source
+(`cmd/local-ai`, `CGO_ENABLED=0 GOOS=windows`).
+
+**Summary by license:** MIT (189) · Apache-2.0 (142) · BSD-3-Clause (67) ·
+BSD-2-Clause (13) · MPL-2.0 (8) · ISC (3) · Public Domain (1) · Apache-2.0 OR MIT (1) ·
+No license file declared upstream (2).
+
+The **MPL-2.0** components (weak, file-level copyleft) are used unmodified; the source
+of those files remains available at each project's public repository. Two modules
+(`github.com/mudler/skillserver`, `github.com/eritikass/githubmarkdownconvertergo`)
+publish no license file upstream — they are pure-Go and listed here for transparency.
+
+**Full enumeration** (module — license):
+
+- dario.cat/mergo — BSD-3-Clause
+- filippo.io/bigmod — BSD-3-Clause
+- filippo.io/keygen — ISC
+- github.com/JohannesKaufmann/dom — MIT
+- github.com/JohannesKaufmann/html-to-markdown/v2 — MIT
+- github.com/KyleBanks/depth — MIT
+- github.com/Masterminds/goutils — Apache-2.0
+- github.com/Masterminds/semver/v3 — MIT
+- github.com/Masterminds/sprig/v3 — MIT
+- github.com/Microsoft/go-winio — MIT
+- github.com/Microsoft/hcsshim — MIT
+- github.com/ProtonMail/go-crypto — BSD-3-Clause
+- github.com/PuerkitoBio/goquery — BSD-3-Clause
+- github.com/RoaringBitmap/roaring/v2 — Apache-2.0
+- github.com/alecthomas/chroma/v2 — MIT
+- github.com/alecthomas/kong — MIT
+- github.com/andybalholm/brotli — MIT
+- github.com/andybalholm/cascadia — BSD-2-Clause
+- github.com/antchfx/htmlquery — MIT
+- github.com/antchfx/xmlquery — MIT
+- github.com/antchfx/xpath — MIT
+- github.com/asaskevich/govalidator — MIT
+- github.com/aws/aws-sdk-go-v2 — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/config — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/credentials — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/feature/ec2/imds — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/internal/configsources — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/internal/sync/singleflight — BSD-3-Clause
+- github.com/aws/aws-sdk-go-v2/internal/v4a — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/service/internal/checksum — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/service/internal/presigned-url — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/service/internal/s3shared — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/service/s3 — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/service/signin — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/service/sso — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/service/ssooidc — Apache-2.0
+- github.com/aws/aws-sdk-go-v2/service/sts — Apache-2.0
+- github.com/aws/smithy-go — Apache-2.0
+- github.com/aws/smithy-go/internal/sync/singleflight — BSD-3-Clause
+- github.com/aymanbagabas/go-osc52/v2 — MIT
+- github.com/aymerick/douceur — MIT
+- github.com/benbjohnson/clock — MIT
+- github.com/beorn7/perks/quantile — MIT
+- github.com/bits-and-blooms/bitset — BSD-3-Clause
+- github.com/blang/semver — MIT
+- github.com/blevesearch/bleve/v2 — Apache-2.0
+- github.com/blevesearch/bleve_index_api — Apache-2.0
+- github.com/blevesearch/geo — Apache-2.0
+- github.com/blevesearch/go-porterstemmer — MIT
+- github.com/blevesearch/gtreap — MIT
+- github.com/blevesearch/mmap-go — BSD-3-Clause
+- github.com/blevesearch/scorch_segment_api/v2 — Apache-2.0
+- github.com/blevesearch/segment — Apache-2.0
+- github.com/blevesearch/snowballstem — BSD-3-Clause
+- github.com/blevesearch/upsidedown_store_api — Apache-2.0
+- github.com/blevesearch/vellum — Apache-2.0
+- github.com/blevesearch/vellum/levenshtein — Apache-2.0
+- github.com/blevesearch/zapx/v11 — Apache-2.0
+- github.com/blevesearch/zapx/v12 — Apache-2.0
+- github.com/blevesearch/zapx/v13 — Apache-2.0
+- github.com/blevesearch/zapx/v14 — Apache-2.0
+- github.com/blevesearch/zapx/v15 — Apache-2.0
+- github.com/blevesearch/zapx/v16 — Apache-2.0
+- github.com/bwmarrin/discordgo — BSD-3-Clause
+- github.com/c-robinson/iplib — MIT
+- github.com/cenkalti/backoff/v4 — MIT
+- github.com/cenkalti/backoff/v5 — MIT
+- github.com/cespare/xxhash/v2 — MIT
+- github.com/charmbracelet/colorprofile — MIT
+- github.com/charmbracelet/glamour — MIT
+- github.com/charmbracelet/lipgloss — MIT
+- github.com/charmbracelet/x/ansi — MIT
+- github.com/charmbracelet/x/cellbuf — MIT
+- github.com/charmbracelet/x/exp/slice — MIT
+- github.com/charmbracelet/x/term — MIT
+- github.com/cloudflare/circl — BSD-3-Clause
+- github.com/containerd/cgroups/stats/v1 — Apache-2.0
+- github.com/containerd/containerd — Apache-2.0
+- github.com/containerd/continuity/fs — Apache-2.0
+- github.com/containerd/errdefs — Apache-2.0
+- github.com/containerd/log — Apache-2.0
+- github.com/coreos/go-oidc/v3/oidc — Apache-2.0
+- github.com/creachadair/otp — BSD-3-Clause
+- github.com/cyberphone/json-canonicalization/go/src/webpki.org/jsoncanonicalizer — Apache-2.0
+- github.com/cyphar/filepath-securejoin — MPL-2.0
+- github.com/davidlazar/go-crypto/salsa20 — MIT
+- github.com/decred/dcrd/dcrec/secp256k1/v4 — ISC
+- github.com/dhowden/tag — BSD-2-Clause
+- github.com/digitorus/pkcs7 — MIT
+- github.com/digitorus/timestamp — BSD-2-Clause
+- github.com/dlclark/regexp2 — MIT
+- github.com/docker/cli/cli/config — Apache-2.0
+- github.com/docker/docker-credential-helpers — MIT
+- github.com/docker/docker/api/types — Apache-2.0
+- github.com/dsnet/compress — BSD-3-Clause
+- github.com/dunglas/httpsfv — BSD-3-Clause
+- github.com/emersion/go-imap/v2 — MIT
+- github.com/emersion/go-message — MIT
+- github.com/emersion/go-sasl — MIT
+- github.com/emersion/go-smtp — MIT
+- github.com/emirpasic/gods — BSD-2-Clause
+- github.com/emirpasic/gods/v2 — BSD-2-Clause
+- github.com/eritikass/githubmarkdownconvertergo — No license file declared upstream
+- github.com/filecoin-project/go-clock — MIT
+- github.com/flynn/noise — BSD-3-Clause
+- github.com/fsnotify/fsnotify — BSD-3-Clause
+- github.com/go-audio/audio — Apache-2.0
+- github.com/go-audio/riff — Apache-2.0
+- github.com/go-audio/wav — Apache-2.0
+- github.com/go-git/gcfg — BSD-3-Clause
+- github.com/go-git/go-billy/v5 — Apache-2.0
+- github.com/go-git/go-git/v5 — Apache-2.0
+- github.com/go-jose/go-jose/v4 — Apache-2.0
+- github.com/go-jose/go-jose/v4/json — BSD-3-Clause
+- github.com/go-logr/logr — Apache-2.0
+- github.com/go-logr/stdr — Apache-2.0
+- github.com/go-ole/go-ole — MIT
+- github.com/go-openapi/analysis — Apache-2.0
+- github.com/go-openapi/errors — Apache-2.0
+- github.com/go-openapi/jsonpointer — Apache-2.0
+- github.com/go-openapi/jsonreference — Apache-2.0
+- github.com/go-openapi/loads — Apache-2.0
+- github.com/go-openapi/runtime — Apache-2.0
+- github.com/go-openapi/runtime/middleware/denco — MIT
+- github.com/go-openapi/spec — Apache-2.0
+- github.com/go-openapi/strfmt — Apache-2.0
+- github.com/go-openapi/swag — Apache-2.0
+- github.com/go-openapi/swag/cmdutils — Apache-2.0
+- github.com/go-openapi/swag/conv — Apache-2.0
+- github.com/go-openapi/swag/fileutils — Apache-2.0
+- github.com/go-openapi/swag/jsonname — Apache-2.0
+- github.com/go-openapi/swag/jsonutils — Apache-2.0
+- github.com/go-openapi/swag/loading — Apache-2.0
+- github.com/go-openapi/swag/mangling — Apache-2.0
+- github.com/go-openapi/swag/netutils — Apache-2.0
+- github.com/go-openapi/swag/stringutils — Apache-2.0
+- github.com/go-openapi/swag/typeutils — Apache-2.0
+- github.com/go-openapi/swag/yamlutils — Apache-2.0
+- github.com/go-openapi/validate — Apache-2.0
+- github.com/go-telegram/bot — MIT
+- github.com/go-viper/mapstructure/v2 — MIT
+- github.com/gobwas/glob — MIT
+- github.com/gocolly/colly — Apache-2.0
+- github.com/gofiber/fiber/v2 — MIT
+- github.com/gofiber/fiber/v2/internal/schema — BSD-3-Clause
+- github.com/gofrs/flock — BSD-3-Clause
+- github.com/gogo/protobuf — BSD-3-Clause
+- github.com/golang/groupcache/lru — Apache-2.0
+- github.com/golang/protobuf/proto — BSD-3-Clause
+- github.com/golang/snappy — BSD-3-Clause
+- github.com/gomarkdown/markdown — BSD-2-Clause
+- github.com/google/btree — Apache-2.0
+- github.com/google/certificate-transparency-go — Apache-2.0
+- github.com/google/go-containerregistry — Apache-2.0
+- github.com/google/go-github/v69/github — BSD-3-Clause
+- github.com/google/go-querystring/query — BSD-3-Clause
+- github.com/google/gopacket — BSD-3-Clause
+- github.com/google/jsonschema-go/jsonschema — MIT
+- github.com/google/uuid — BSD-3-Clause
+- github.com/gorilla/css/scanner — BSD-3-Clause
+- github.com/gorilla/websocket — BSD-2-Clause
+- github.com/gpustack/gguf-parser-go — MIT
+- github.com/grpc-ecosystem/grpc-gateway/v2 — BSD-3-Clause
+- github.com/hashicorp/golang-lru — MPL-2.0
+- github.com/hashicorp/golang-lru/v2 — MPL-2.0
+- github.com/hashicorp/golang-lru/v2/simplelru — BSD-3-Clause
+- github.com/henvic/httpretty — MIT
+- github.com/hpcloud/tail — MIT
+- github.com/hpcloud/tail/ratelimiter — MIT
+- github.com/huandu/xstrings — MIT
+- github.com/huin/goupnp — BSD-2-Clause
+- github.com/in-toto/attestation/go/v1 — Apache-2.0
+- github.com/in-toto/in-toto-golang/in_toto — Apache-2.0
+- github.com/ipfs/boxo — Apache-2.0
+- github.com/ipfs/go-cid — MIT
+- github.com/ipfs/go-datastore — MIT
+- github.com/ipfs/go-log — MIT
+- github.com/ipfs/go-log/tracer — MIT
+- github.com/ipfs/go-log/v2 — MIT
+- github.com/ipld/go-ipld-prime — MIT
+- github.com/jackc/pgpassfile — MIT
+- github.com/jackc/pgservicefile — MIT
+- github.com/jackc/pgx/v5 — MIT
+- github.com/jackc/puddle/v2 — MIT
+- github.com/jackpal/go-nat-pmp — Apache-2.0
+- github.com/jaypipes/ghw — Apache-2.0
+- github.com/jaypipes/pcidb — Apache-2.0
+- github.com/jbenet/go-context/io — MIT
+- github.com/jbenet/go-temp-err-catcher — MIT
+- github.com/jinzhu/inflection — MIT
+- github.com/jinzhu/now — MIT
+- github.com/joho/godotenv — MIT
+- github.com/jolestar/go-commons-pool/v2 — Apache-2.0
+- github.com/json-iterator/go — MIT
+- github.com/jung-kurt/gofpdf — MIT
+- github.com/kennygrant/sanitize — BSD-3-Clause
+- github.com/kevinburke/ssh_config — MIT
+- github.com/klauspost/compress — Apache-2.0
+- github.com/klauspost/compress/internal/snapref — BSD-3-Clause
+- github.com/klauspost/compress/zstd/internal/xxhash — MIT
+- github.com/klauspost/cpuid/v2 — MIT
+- github.com/klauspost/pgzip — MIT
+- github.com/klippa-app/go-pdfium — MIT
+- github.com/koron/go-ssdp — MIT
+- github.com/labstack/echo/v4 — MIT
+- github.com/labstack/gommon — MIT
+- github.com/libp2p/go-buffer-pool — MIT
+- github.com/libp2p/go-cidranger — MIT
+- github.com/libp2p/go-flow-metrics — MIT
+- github.com/libp2p/go-libp2p — MIT
+- github.com/libp2p/go-libp2p-asn-util — MIT
+- github.com/libp2p/go-libp2p-kad-dht — MIT
+- github.com/libp2p/go-libp2p-kbucket — MIT
+- github.com/libp2p/go-libp2p-pubsub — Apache-2.0
+- github.com/libp2p/go-libp2p-record — MIT
+- github.com/libp2p/go-libp2p-routing-helpers/tracing — MIT
+- github.com/libp2p/go-libp2p/p2p/net/nat/internal/nat — Apache-2.0
+- github.com/libp2p/go-libp2p/p2p/transport/websocket — Apache-2.0
+- github.com/libp2p/go-msgio — MIT
+- github.com/libp2p/go-netroute — BSD-3-Clause
+- github.com/libp2p/go-reuseport — ISC
+- github.com/libp2p/go-yamux/v5 — MPL-2.0
+- github.com/libp2p/zeroconf/v2 — MIT
+- github.com/lithammer/fuzzysearch/fuzzy — MIT
+- github.com/lucasb-eyer/go-colorful — MIT
+- github.com/mattn/go-colorable — MIT
+- github.com/mattn/go-isatty — MIT
+- github.com/mattn/go-runewidth — MIT
+- github.com/mholt/archiver/v3 — MIT
+- github.com/microcosm-cc/bluemonday — BSD-3-Clause
+- github.com/miekg/dns — BSD-3-Clause
+- github.com/minio/sha256-simd — Apache-2.0
+- github.com/mitchellh/colorstring — MIT
+- github.com/mitchellh/copystructure — MIT
+- github.com/mitchellh/reflectwalk — MIT
+- github.com/moby/sys/sequential — Apache-2.0
+- github.com/moby/sys/userns — Apache-2.0
+- github.com/modelcontextprotocol/go-sdk — Apache-2.0
+- github.com/modern-go/concurrent — Apache-2.0
+- github.com/modern-go/reflect2 — Apache-2.0
+- github.com/mr-tron/base58 — MIT
+- github.com/mudler/LocalAGI — MIT
+- github.com/mudler/LocalAI — MIT
+- github.com/mudler/cogito — Apache-2.0
+- github.com/mudler/edgevpn — Apache-2.0
+- github.com/mudler/go-processmanager — MIT
+- github.com/mudler/localrecall — MIT
+- github.com/mudler/memory — BSD-3-Clause
+- github.com/mudler/skillserver — No license file declared upstream
+- github.com/mudler/water — BSD-3-Clause
+- github.com/mudler/xlog — MIT
+- github.com/muesli/reflow — MIT
+- github.com/muesli/termenv — MIT
+- github.com/multiformats/go-base32 — BSD-3-Clause
+- github.com/multiformats/go-base36 — Apache-2.0 OR MIT
+- github.com/multiformats/go-multiaddr — MIT
+- github.com/multiformats/go-multiaddr-dns — MIT
+- github.com/multiformats/go-multiaddr-fmt — MIT
+- github.com/multiformats/go-multibase — MIT
+- github.com/multiformats/go-multicodec — Apache-2.0
+- github.com/multiformats/go-multihash — MIT
+- github.com/multiformats/go-multistream — MIT
+- github.com/multiformats/go-varint — MIT
+- github.com/munnerz/goautoneg — BSD-3-Clause
+- github.com/nats-io/jwt/v2 — Apache-2.0
+- github.com/nats-io/nats.go — Apache-2.0
+- github.com/nats-io/nkeys — Apache-2.0
+- github.com/nats-io/nuid — Apache-2.0
+- github.com/nwaples/rardecode — BSD-2-Clause
+- github.com/oklog/ulid — Apache-2.0
+- github.com/olekukonko/tablewriter — MIT
+- github.com/opencontainers/go-digest — Apache-2.0
+- github.com/opencontainers/image-spec/specs-go — Apache-2.0
+- github.com/opentracing/opentracing-go — Apache-2.0
+- github.com/otiai10/copy — MIT
+- github.com/otiai10/mint — MIT
+- github.com/oxffaa/gopher-parse-sitemap — MIT
+- github.com/pbnjay/memory — BSD-3-Clause
+- github.com/peterbourgon/diskv — MIT
+- github.com/phayes/freeport — BSD-3-Clause
+- github.com/philippgille/chromem-go — MPL-2.0
+- github.com/pierrec/lz4/v4 — BSD-3-Clause
+- github.com/pion/datachannel — MIT
+- github.com/pion/dtls/v3 — MIT
+- github.com/pion/ice/v4 — MIT
+- github.com/pion/interceptor — MIT
+- github.com/pion/logging — MIT
+- github.com/pion/mdns/v2 — MIT
+- github.com/pion/randutil — MIT
+- github.com/pion/rtcp — MIT
+- github.com/pion/rtp — MIT
+- github.com/pion/sctp — MIT
+- github.com/pion/sdp/v3 — MIT
+- github.com/pion/srtp/v3 — MIT
+- github.com/pion/stun/v3 — MIT
+- github.com/pion/transport/v4 — MIT
+- github.com/pion/turn/v4 — MIT
+- github.com/pion/webrtc/v4 — MIT
+- github.com/pjbgf/sha1cd — Apache-2.0
+- github.com/pkg/errors — BSD-2-Clause
+- github.com/pkoukk/tiktoken-go — MIT
+- github.com/polydawn/refmt — MIT
+- github.com/prometheus/client_golang/internal/github.com/golang/gddo/httputil — BSD-3-Clause
+- github.com/prometheus/client_golang/prometheus — Apache-2.0
+- github.com/prometheus/client_model/go — Apache-2.0
+- github.com/prometheus/common — Apache-2.0
+- github.com/prometheus/otlptranslator — Apache-2.0
+- github.com/quic-go/qpack — MIT
+- github.com/quic-go/quic-go — MIT
+- github.com/quic-go/webtransport-go — MIT
+- github.com/rivo/uniseg — MIT
+- github.com/robfig/cron/v3 — MIT
+- github.com/rs/zerolog — MIT
+- github.com/russross/blackfriday — BSD-2-Clause
+- github.com/saintfish/chardet — MIT
+- github.com/sashabaranov/go-openai — Apache-2.0
+- github.com/schollz/progressbar/v3 — MIT
+- github.com/secure-systems-lab/go-securesystemslib — MIT
+- github.com/segmentio/asm — MIT
+- github.com/segmentio/encoding — MIT
+- github.com/sergi/go-diff/diffmatchpatch — MIT
+- github.com/shibumi/go-pathspec — Apache-2.0
+- github.com/shirou/gopsutil/v3 — BSD-3-Clause
+- github.com/shopspring/decimal — MIT
+- github.com/sigstore/protobuf-specs/gen/pb-go — Apache-2.0
+- github.com/sigstore/rekor-tiles/v2 — Apache-2.0
+- github.com/sigstore/rekor/pkg — Apache-2.0
+- github.com/sigstore/sigstore-go/pkg — Apache-2.0
+- github.com/sigstore/sigstore/pkg — Apache-2.0
+- github.com/sigstore/timestamp-authority/v2/pkg/verification — Apache-2.0
+- github.com/sirupsen/logrus — MIT
+- github.com/skeema/knownhosts — Apache-2.0
+- github.com/slack-go/slack — BSD-2-Clause
+- github.com/smallnest/ringbuffer — MIT
+- github.com/songgao/packets/ethernet — BSD-3-Clause
+- github.com/spaolacci/murmur3 — BSD-3-Clause
+- github.com/spf13/cast — MIT
+- github.com/ssor/bom — MIT
+- github.com/sv-tools/openapi/spec — MIT
+- github.com/swaggo/echo-swagger — MIT
+- github.com/swaggo/files/v2 — MIT
+- github.com/swaggo/swag — MIT
+- github.com/swaggo/swag/v2 — MIT
+- github.com/temoto/robotstxt — MIT
+- github.com/tetratelabs/wazero — Apache-2.0
+- github.com/theupdateframework/go-tuf/v2/metadata — Apache-2.0
+- github.com/thoj/go-ircevent — BSD-3-Clause
+- github.com/tidwall/gjson — MIT
+- github.com/tidwall/match — MIT
+- github.com/tidwall/pretty — MIT
+- github.com/tidwall/sjson — MIT
+- github.com/timbutler/zxcvbn — MIT
+- github.com/tmc/langchaingo — MIT
+- github.com/traefik/yaegi — Apache-2.0
+- github.com/transparency-dev/formats/log — Apache-2.0
+- github.com/transparency-dev/merkle — Apache-2.0
+- github.com/ulikunitz/xz — BSD-3-Clause
+- github.com/valyala/bytebufferpool — MIT
+- github.com/valyala/fasthttp — MIT
+- github.com/valyala/fasthttp/reuseport — MIT
+- github.com/valyala/fasttemplate — MIT
+- github.com/whyrusleeping/go-keyspace — MIT
+- github.com/wlynxg/anet — BSD-3-Clause
+- github.com/xanzy/ssh-agent — Apache-2.0
+- github.com/xi2/xz — Public Domain
+- github.com/xo/terminfo — MIT
+- github.com/yosida95/uritemplate/v3 — BSD-3-Clause
+- github.com/yuin/goldmark — MIT
+- github.com/yuin/goldmark-emoji — MIT
+- github.com/yusufpapurcu/wmi — MIT
+- go.etcd.io/bbolt — MIT
+- go.mau.fi/util — MPL-2.0
+- go.mongodb.org/mongo-driver — Apache-2.0
+- go.opencensus.io — Apache-2.0
+- go.opentelemetry.io/auto/sdk — Apache-2.0
+- go.opentelemetry.io/otel — Apache-2.0
+- go.opentelemetry.io/otel/exporters/prometheus — Apache-2.0
+- go.opentelemetry.io/otel/metric — Apache-2.0
+- go.opentelemetry.io/otel/sdk — Apache-2.0
+- go.opentelemetry.io/otel/sdk/metric — Apache-2.0
+- go.opentelemetry.io/otel/trace — Apache-2.0
+- go.starlark.net — BSD-3-Clause
+- go.uber.org/dig — MIT
+- go.uber.org/fx — MIT
+- go.uber.org/multierr — MIT
+- go.uber.org/zap — MIT
+- go.yaml.in/yaml/v2 — Apache-2.0
+- go.yaml.in/yaml/v3 — MIT
+- golang.org/x/crypto — BSD-3-Clause
+- golang.org/x/exp — BSD-3-Clause
+- golang.org/x/mod — BSD-3-Clause
+- golang.org/x/net — BSD-3-Clause
+- golang.org/x/oauth2 — BSD-3-Clause
+- golang.org/x/sync — BSD-3-Clause
+- golang.org/x/sys — BSD-3-Clause
+- golang.org/x/term — BSD-3-Clause
+- golang.org/x/text — BSD-3-Clause
+- golang.org/x/time/rate — BSD-3-Clause
+- golang.org/x/tools — BSD-3-Clause
+- golang.zx2c4.com/wintun — MIT
+- golang.zx2c4.com/wireguard/tun — MIT
+- golang.zx2c4.com/wireguard/windows/tunnel/winipcfg — MIT
+- gonum.org/v1/gonum/mathext — BSD-3-Clause
+- google.golang.org/appengine — Apache-2.0
+- google.golang.org/genproto/googleapis/api — Apache-2.0
+- google.golang.org/genproto/googleapis/rpc/status — Apache-2.0
+- google.golang.org/grpc — Apache-2.0
+- google.golang.org/protobuf — BSD-3-Clause
+- gopkg.in/fsnotify.v1 — BSD-3-Clause
+- gopkg.in/tomb.v1 — BSD-3-Clause
+- gopkg.in/warnings.v0 — BSD-2-Clause
+- gopkg.in/yaml.v2 — Apache-2.0
+- gopkg.in/yaml.v3 — MIT
+- gorm.io/driver/postgres — MIT
+- gorm.io/gorm — MIT
+- jaytaylor.com/html2text — MIT
+- lukechampine.com/blake3 — MIT
+- maunium.net/go/maulogger/v2 — MPL-2.0
+- maunium.net/go/mautrix — MPL-2.0
+- maunium.net/go/mautrix/pushrules/glob — MIT
+- mvdan.cc/xurls/v2 — BSD-3-Clause
+- oras.land/oras-go/v2 — Apache-2.0
+- sigs.k8s.io/yaml — Apache-2.0
+
+### Application frameworks and libraries (linked into / shipped with the app)
+
+- **Tauri** / **@tauri-apps/api**: MIT License / Apache-2.0.
+- **React** / **React-DOM**: MIT License.
+- **Vite** / **Vitest**: MIT License.
+- **Tailwind CSS** / **@tailwindcss/vite**: MIT License.
+- **Lucide Icons** (`lucide-react`): ISC License.
+- **react-router-dom**: MIT License.
+- **i18next** / **react-i18next** / **i18next-resources-to-backend**: MIT License.
+- **TypeScript**: Apache-2.0.
+
+### Rust crates (linked into the Grafia Local binary)
+
+- **tokio**, **serde**, **serde_json**, **toml**, **base64**, **reqwest**,
+  **tray-icon**, **image**: MIT License.
+- **axum**: MIT License.
+- **sysinfo**: MIT License.
+- **windows** (windows-rs): MIT License / Apache-2.0.
+- **rustls** / **aws-lc-rs** (TLS for on-demand downloads): Apache-2.0 / ISC /
+  (aws-lc-rs: Apache-2.0 OR ISC, with ISC/OpenSSL/SSLeay notices for the underlying
+  AWS-LC). Source: <https://github.com/aws/aws-lc-rs>.
+
+---
+
+## 2. Inference engines and voices — downloaded on demand from upstream
+
+When you install a pack, Grafia Local downloads these **directly from their official
+release channels**; Grafia does not re-host or redistribute them. Attributions are
+provided for transparency.
+
+- **llama.cpp** (`llama-server` + `ggml`; chat, embeddings, reranking): MIT License.
+  Copyright (c) 2023 Georgi Gerganov and contributors. Downloaded from the official
+  release: <https://github.com/ggml-org/llama.cpp/releases>
+- **whisper.cpp** (`whisper-server`; speech-to-text): MIT License.
+  Copyright (c) 2023 Georgi Gerganov and contributors.
+  <https://github.com/ggml-org/whisper.cpp/releases>
+- **Piper TTS engine** (`piper.exe` + `piper_phonemize.dll`): MIT License.
+  Copyright (c) 2023 Michael Hansen. Downloaded from the official release of the
+  archived project: <https://github.com/rhasspy/piper> (tag `2023.11.14-2`).
+- **ONNX Runtime** (used by Piper and sherpa-onnx): MIT License. Copyright (c) Microsoft
+  Corporation. <https://github.com/microsoft/onnxruntime>
+- **sherpa-onnx** (`sherpa-onnx-offline-tts.exe`; Kokoro text-to-speech): Apache-2.0
+  License. Copyright (c) 2023 Xiaomi Corporation (k2-fsa). Downloaded from the official
+  release: <https://github.com/k2-fsa/sherpa-onnx/releases>
+
+### eSpeak-NG — GNU General Public License v3.0 (GPL-v3)
+
+Two on-demand voice engines include **eSpeak-NG** (`espeak-ng.dll` + `espeak-ng-data/`)
+as their phonemizer:
+
+- the **Piper** release, via `piper_phonemize.dll`;
+- the **sherpa-onnx** release (Kokoro TTS), which links eSpeak-NG (through piper-phonemize)
+  for grapheme-to-phoneme conversion.
+
+In both cases eSpeak-NG is **downloaded directly from the upstream release on GitHub**
+(`rhasspy/piper` and `k2-fsa/sherpa-onnx` respectively), not distributed by Grafia Local.
+Because Grafia does not convey this component, the GPLv3 distribution obligations attach to
+the upstream projects, not to Grafia. Grafia invokes both engines only as **separate
+processes** (arm's-length), never linking their libraries into its own binary. The source
+for the exact versions is published by the upstream projects:
+<https://github.com/espeak-ng/espeak-ng>, <https://github.com/rhasspy/piper> and
+<https://github.com/k2-fsa/sherpa-onnx>.
+
+### Voice models (downloaded on demand)
+
+Piper voices are downloaded on demand from Hugging Face (`rhasspy/piper-voices`). Each
+voice keeps the license of its training dataset (public domain, CC0, CC BY 3.0 / 4.0,
+CC BY-SA, Apache 2.0, or a BSD-style or custom license that permits commercial use). The
+catalog is audited against the whole training chain of each voice (its own dataset plus
+that of every voice it was fine-tuned from); `THIRD-PARTY-VOICES.md` lists the full
+per-voice attribution (required for CC BY / CC BY-SA voices). Voices that Piper has
+retrained (Piper 1.5 format) but the bundled engine cannot load yet are left out of the
+catalog until the engine supports that format.
+
+> **Note on this web copy (2026-11-13).** The text above describes the new 27-voice catalog.
+> Grafia Local 1.0.8, the published version, still offers all 92 voices: the 27 of the new
+> catalog plus the 65 listed below as retired, which stop being offered with the next
+> version. The retired voices keep the license stated on their `MODEL_CARD`, and not all of
+> them permit commercial use: some have no verifiable commercial permission, Natia
+> (`ka_GE-natia-medium`, RHVoice) allows personal use only, and Lanfrica
+> (`sw_CD-lanfrica-medium`) has a non-commercial dataset. See the voice section below.
+
+The **Kokoro** voice model (a single model containing all its voices, used by
+sherpa-onnx) is downloaded on demand from Hugging Face (`csukuangfj`) and is
+**Apache-2.0** (hexgrad/Kokoro-82M); NOTICE/attribution required, no binding use
+restrictions. The `espeak-ng-data` shipped alongside it is GPL-v3 (see the eSpeak-NG
+note above).
+
+---
+
+## 3. GPU / Media backends and model weights — downloaded on demand
+
+Installing a **GPU** or **Media** pack downloads two kinds of artifact:
+
+- **Backends** (the executables/libraries that do image/music/video generation) —
+  these are **Grafia's own builds**, downloaded from Grafia's public release repository
+  (`grafia-app/grafia-releases`). **Each backend archive ships its own
+  `THIRD_PARTY_NOTICES.md`** (see `scripts/backends-factory/notices/`) covering the
+  components it contains, including the **FFmpeg (LGPL) source offer** for the video
+  backend. Summary of the licenses involved:
+  - Image backend (`stablediffusion-ggml`): stable-diffusion.cpp + ggml — **MIT**.
+  - Music backend (`acestep`): acestep.cpp + ggml — **MIT**.
+  - Video backend (`video`): stable-diffusion.cpp + ggml (**MIT**) + **FFmpeg**
+    (LGPL-2.1-or-later; the bundled build enables `--enable-version3`, so the binary
+    is governed by the **LGPL v3**; built without `--enable-gpl`) + **libopenh264**
+    (BSD-2-Clause, Cisco). The video archive carries the FFmpeg corresponding-source
+    offer, and the exact corresponding source (FFmpeg at the bundled commit + the
+    BtbN build scripts) is archived as assets of the same release that hosts the
+    backend tarballs (`grafia-app/grafia-releases`).
+
+- **Model weights** — downloaded **directly from Hugging Face** (the original
+  publishers' repositories). Grafia does **not** re-host the weights. Their licenses,
+  which apply to your use of the models, are:
+  - **Stable Diffusion 1.5** (image): **CreativeML-OpenRAIL-M**. This is a
+    *use-restricted* (RAIL) license: commercial use and redistribution are allowed, but
+    it forbids a list of uses (**Attachment A** — illegal/harmful content, disinformation,
+    discrimination, unqualified medical/legal advice, etc.). By using this model through
+    Grafia Local you agree to those use restrictions. Full text:
+    <https://huggingface.co/spaces/CompVis/stable-diffusion-license>
+  - **ACE-Step 1.5** (music): model weights **Apache-2.0** (ACE Studio / StepFun);
+    GGUF packaging **MIT** (Serveurperso; GGUF conversion/merge work by community
+    contributors Aryanne and jeankassio). NOTICE/attribution required; no binding use
+    restrictions.
+  - **WAN 2.1 T2V** (video): **Apache-2.0** (Wan-AI; umt5 encoder from Google via
+    `city96`). NOTICE/attribution + upstream acceptable-use notice.
+
+> Note on LTX-2 (not shipped): if an LTX-2 video model is ever offered, it is **not**
+> FOSS — it is governed by the *LTX-2 Community License Agreement* (revenue cap, use
+> restrictions, no re-hosting of weights) and must be presented as an explicitly flagged,
+> on-demand-only extra with its own license notice. It is intentionally absent from this
+> version.
+
+---
+
+_Generated for Grafia Local compliance. The LocalAI binary in the installer is an own
+build from the upstream source linked above; all other engines, backends and weights are
+downloaded on demand from the official sources listed here. Source offers and written
+requests: https://github.com/grafia-app/grafia-releases/issues (valid for three years from the date of distribution)._
+
+
+================================================================================
+
+# Voces TTS de terceros — atribución y licencias
+
+> **Nota de esta copia web (2026-11-13).** Grafia Local 1.0.8, la versión publicada, todavía
+> ofrece las 92 voces: las 27 de «Voces incluidas» y las 65 de «Voces retiradas que pueden
+> seguir instaladas», que dejarán de ofrecerse con la próxima versión. Las 27 llevan su licencia
+> auditada; las 65 retiradas, la de su `MODEL_CARD`, y no todas permiten el uso comercial (ver la
+> sección de retiradas: Natia solo admite uso personal y Lanfrica tiene un dataset no comercial).
+
+Grafia Local sintetiza voz con el motor **Piper** (`rhasspy/piper-voices`, MIT como
+agregado). Cada voz hereda la licencia de los **datasets** con los que se entrenó. Esta es
+la lista de las **27 voces** del catálogo (1 default + 26 de la lista auditada de Grafia
+Notes), descargadas de la revisión `b710b0ba0740` de `rhasspy/piper-voices` y auditadas
+contra los `MODEL_CARD` de la revisión `2f358b6a560e`.
+
+**Criterio (desde el 2026-11-12): la cadena de entrenamiento entera, como Piper.** Una voz
+solo está en el catálogo si permiten el uso comercial su dataset **y** el de cada voz de la
+que se afinó, hasta una entrenada desde cero (criterio de `docs/COMMERCIAL_USE.md` de
+`OHF-Voice/piper1-gpl`, consultado el 2026-11-12). Quedan fuera todo lo afinado desde
+`lessac` (Blizzard 2013, solo investigación) o `ryan` (CC BY-NC-SA) y las voces cuyo dataset
+no tiene licencia comercial verificable. Piper no toma postura sobre si unos pesos afinados
+heredan la licencia de su base ([piper#271](https://github.com/rhasspy/piper/discussions/271));
+su lista simplemente evita esas bases, y Grafia también.
+
+Las marcadas **CC BY** / **CC BY-SA** requieren la atribución que se reproduce abajo
+(cumplida con este fichero, y enlazada desde la pantalla *Acerca de* de la app). Las de
+**dominio público / CC0** se listan por cortesía aunque no exijan atribución.
+
+> **Excepción con riesgo anotado — base sin documentar (5 voces):** `lv_LV-aivars-medium`,
+> `pt_PT-tugao-medium`, `sl_SI-artur-medium`, `te_IN-padmavathi-medium` y
+> `te_IN-venkatesh-medium`. Su dataset permite el uso comercial, pero su tarjeta no dice si
+> se entrenaron desde cero; Piper las deja fuera de su lista hasta que lo aclare quien las
+> entrenó. Se quedan por decisión del propietario; si se confirma que parten de
+> lessac/ryan, salen.
+
+> **Cori medium.** La que se descarga hoy (revisión `b710b0ba0740`) es la de Bryce Beattie,
+> entrenada desde cero con grabaciones de LibriVox: dominio público. La revisión `2f358b6a560e`
+> la sustituye por una versión reentrenada sobre el *Hi-Fi Multi-Speaker English TTS Dataset*
+> de NVIDIA (OpenSLR SLR109, lectora 92 Cori Samuel, CC BY 4.0), que también es el modelo base
+> `hifi_tts_92` de varias voces reentrenadas; exige Piper 1.5. Cuando el motor la cargue, esta
+> línea pasa a CC BY 4.0 con esa atribución.
+
+> **Voces retiradas a la espera del motor.** Piper reentrenó 21 voces sobre bases limpias
+> (`rdh`, CC0, y `hifi_tts_92`) en formato Piper 1.5 (`vowel_clusters`). El motor actual,
+> `piper.exe` 2023.11.14-2, no las carga, y la versión anterior que sí carga de 19 de ellas
+> sigue afinada desde lessac, así que esas 19 **no están en el catálogo**. Vuelven con su
+> versión reentrenada cuando el motor cargue el formato Piper 1.5 (cambiar de motor es una
+> tarea aparte, sin decidir). Las otras 2 (`en_GB-cori-medium`, `nl_BE-rdh-medium`) ya eran
+> voces entrenadas desde cero y se quedan. Las 19: `bg_BG-dimitar-medium`,
+> `cs_CZ-jirka-medium`, `de_DE-thorsten-medium`, `en_GB-alba-medium`,
+> `en_GB-jenny_dioco-medium`, `en_US-joe-medium`, `es_ES-davefx-medium`,
+> `es_ES-sharvard-medium`, `fi_FI-harri-medium`, `fr_FR-siwis-medium`,
+> `hu_HU-anna-medium`, `hu_HU-berta-medium`, `hu_HU-imre-medium`,
+> `pl_PL-darkman-medium`, `pt_BR-faber-medium`, `ro_RO-mihai-medium`,
+> `ru_RU-denis-medium`, `ru_RU-dmitri-medium` y `sk_SK-lili-medium`.
+
+> **Procedencia del SPDX:** `ljspeech` (LJ Speech, entrenada desde cero) y las 26 voces
+> restantes llevan el SPDX del dataset verificado contra su `MODEL_CARD` en la revisión
+> `2f358b6a560e` (2026-11-12). Los datasets de las voces islandesas (Talrómur) y de
+> Riccardo / Eva K (M-AILABS) figuran como «See URL» en su tarjeta; su licencia (CC BY 4.0
+> y licencia tipo BSD, respectivamente) sale de la auditoría de Grafia Notes
+> (`docs/legal/TTS_LICENSES.md`).
+
+> **Nota para cuando vuelva Jenny.** La voz `en_GB-jenny_dioco-medium` (retirada, ver arriba)
+> no es CC-BY-4.0: su dataset tiene licencia propia (SPDX `LicenseRef-Jenny-Dioco`,
+> <https://github.com/dioco-group/jenny-tts-dataset>) que permite el uso comercial y exige
+> que, donde se genere audio con ella en respuesta a una acción del usuario, la voz se llame
+> «Jenny» y, si es práctico, «Jenny (Dioco)». La app ya la muestra así (`nombreVisibleVoz`).
+>
+> Voces purgadas por licencia (NO incluidas): `amy` (en_US) y `alan` (en_GB),
+> entrenadas sobre el dataset **Blizzard/Lessac** que prohíbe el uso comercial
+> (ver [piper#271](https://github.com/rhasspy/piper/discussions/271)); `tom` (fr),
+> licenciada **AGPLv3** (copyleft incompatible con software propietario); **Natia**
+> (ka_GE), cuya licencia (RHVoice) solo permite el uso personal y prohíbe incluirla en
+> un producto; **Lanfrica** (sw_CD), con dataset no comercial según Piper; y, desde el
+> 2026-11-12, las **44** voces afinadas desde lessac o ryan o sin permiso verificable
+> (entre otras `thorsten` low/high, `kathleen`, `paola`, `ald`, `karlsson`, `kerstin`,
+> `southern_english_female`, `kareem`, `gyro`, `news_tts`, `irina`, `25hours`, `huayan`).
+> Los idiomas que se quedan sin voz Piper usan la voz por defecto (`ljspeech`, inglés).
+
+## Voces incluidas
+
+| Voz (id) | Idioma | Dataset | Licencia | Atribución |
+| --- | --- | --- | --- | --- |
+| `voice-en_US-ljspeech-medium` | Inglés (EE.UU.) | LJ Speech Dataset (Keith Ito) | public-domain | LJ Speech Dataset (Keith Ito) — dominio público |
+| `voice-ca_ES-upc_ona-x_low` | Català | UPC FestCat TTS corpora (Universitat Politècnica de Catalunya) | CC-BY-SA-3.0 | UPC FestCat TTS corpora (Universitat Politècnica de Catalunya) — CC BY-SA 3.0 ES |
+| `voice-ca_ES-upc_pau-x_low` | Català | UPC FestCat TTS corpora (Universitat Politècnica de Catalunya), voz Pau | CC-BY-SA-3.0 | UPC FestCat TTS corpora (Universitat Politècnica de Catalunya), voz Pau — CC BY-SA 3.0 ES |
+| `voice-de_DE-eva_k-x_low` | Deutsch | The M-AILABS Speech Dataset (Eva K) | LicenseRef-M-AILABS-BSD | The M-AILABS Speech Dataset (Eva K) — licencia tipo BSD, © 2017-2019 M-AILABS (texto abajo) |
+| `voice-en_GB-cori-medium` | English UK | LibriVox | public-domain | LibriVox — dominio público (versión de Bryce Beattie, entrenada desde cero) |
+| `voice-en_GB-cori-high` | English UK | LibriVox | public-domain | LibriVox — dominio público |
+| `voice-en_US-john-medium` | English US | John (LibriVox) | public-domain | John (LibriVox) — dominio público (afinada sobre kristin, también dominio público) |
+| `voice-en_US-kristin-medium` | English US | Kristin (LibriVox) | public-domain | Kristin (LibriVox) — dominio público |
+| `voice-es_ES-carlfm-x_low` | Español | Carlfm (carlfm01/my-speech-datasets) | public-domain | Carlfm (carlfm01/my-speech-datasets) — dominio público |
+| `voice-is_IS-bui-medium` | Íslenska | Talrómur (Búi) | CC-BY-4.0 | Talrómur, voz Búi (Reykjavík University / Árni Magnússon Institute) — CC BY 4.0 |
+| `voice-is_IS-salka-medium` | Íslenska | Talrómur (Salka) | CC-BY-4.0 | Talrómur, voz Salka (Reykjavík University / Árni Magnússon Institute) — CC BY 4.0 |
+| `voice-is_IS-steinn-medium` | Íslenska | Talrómur (Steinn) | CC-BY-4.0 | Talrómur, voz Steinn (Reykjavík University / Árni Magnússon Institute) — CC BY 4.0 |
+| `voice-is_IS-ugla-medium` | Íslenska | Talrómur (Ugla) | CC-BY-4.0 | Talrómur, voz Ugla (Reykjavík University / Árni Magnússon Institute) — CC BY 4.0 |
+| `voice-it_IT-riccardo-x_low` | Italiano | The M-AILABS Speech Dataset (Riccardo) | LicenseRef-M-AILABS-BSD | The M-AILABS Speech Dataset (Riccardo) — licencia tipo BSD, © 2017-2019 M-AILABS (texto abajo) |
+| `voice-kk_KZ-iseke-x_low` | Қазақша | ISSAI Kazakh TTS (Iseke) | CC-BY-4.0 | ISSAI Kazakh TTS dataset, voz Iseke (IS2AI) — CC BY 4.0 |
+| `voice-kk_KZ-raya-x_low` | Қазақша | ISSAI Kazakh TTS (Raya) | CC-BY-4.0 | ISSAI Kazakh TTS dataset, voz Raya (IS2AI) — CC BY 4.0 |
+| `voice-lv_LV-aivars-medium` | Latviešu | Aivars (Raivis Dejus) | CC0-1.0 | Aivars (Raivis Dejus) — CC0 |
+| `voice-ne_NP-google-x_low` | नेपाली | Google Nepali TTS (OpenSLR SLR43) | CC-BY-SA-4.0 | Google Nepali TTS (OpenSLR SLR43), © 2016, 2017, 2018 Google LLC — CC BY-SA 4.0 |
+| `voice-nl_BE-nathalie-x_low` | Nederlands BE | Nathalie (rhasspy/dataset-voice-nathalie) | CC0-1.0 | Nathalie (rhasspy/dataset-voice-nathalie) — CC0 |
+| `voice-nl_BE-rdh-x_low` | Nederlands BE | RDH (r-dh/dutch-vl-tts) | CC0-1.0 | RDH (r-dh/dutch-vl-tts), voz x_low — CC0 |
+| `voice-nl_BE-rdh-medium` | Nederlands BE | RDH (r-dh/dutch-vl-tts) | CC0-1.0 | RDH (r-dh/dutch-vl-tts), voz medium — CC0 |
+| `voice-pt_PT-tugao-medium` | Português PT | OHF-Voice/voice-datasets (tugão) | CC0-1.0 | tugão voice (OHF-Voice/voice-datasets) — CC0 |
+| `voice-sl_SI-artur-medium` | Slovenščina | Artur (ppisljar/artur_studio_tts) | CC-BY-4.0 | Artur (ppisljar/artur_studio_tts) — CC BY 4.0 |
+| `voice-sv_SE-nst-medium` | Svenska | NST (Språkbanken, Biblioteca Nacional de Suecia / KBLab) | CC0-1.0 | NST, Språkbanken (National Library of Sweden / KBLab) — CC0 |
+| `voice-te_IN-padmavathi-medium` | తెలుగు | IndicVoices-R (AI4Bharat), voz Padmavathi | CC-BY-4.0 | IndicVoices-R (AI4Bharat), voz Padmavathi — CC BY 4.0 |
+| `voice-te_IN-venkatesh-medium` | తెలుగు | IndicVoices-R (AI4Bharat), voz Venkatesh | CC-BY-4.0 | IndicVoices-R (AI4Bharat), voz Venkatesh — CC BY 4.0 |
+| `voice-uk_UA-lada-x_low` | Українська | Lada (egorsmkv/ukrainian-tts-datasets) | Apache-2.0 | Lada (egorsmkv/ukrainian-tts-datasets) — Apache 2.0 |
+
+## Voces retiradas que pueden seguir instaladas
+
+Estas 65 voces estuvieron en el catálogo de versiones anteriores y **ya no se ofrecen** (criterio
+de cadena entera del 2026-11-12, o formato Piper 1.5 que el motor no carga). Quien instaló alguna
+antes de actualizar la sigue teniendo en su equipo y el motor todavía la sirve, así que su
+atribución sigue aquí. Listarlas no significa que estén incluidas en Grafia Local. Los datos son
+los de su `MODEL_CARD` en la revisión `b710b0ba0740` de `rhasspy/piper-voices`, la que se
+descargó, copiados tal cual; donde la tarjeta dice «See URL», «Unknown» o remite a un fichero, la
+licencia es la que publique esa fuente. Algunas no tienen permiso comercial verificable y otra
+(Natia, `ka_GE-natia-medium`) solo admite uso personal: dejar de servir las voces retiradas
+instaladas está pendiente de decisión (BACKLOG). Karlsson (`de_DE-karlsson-low`) usa el dataset
+M-AILABS, cuya licencia va en la sección siguiente.
+
+| Voz (id de Piper) | Dataset | Licencia según su `MODEL_CARD` |
+|---|---|---|
+| `ar_JO-kareem-low` | <https://github.com/AliMokhammad/arabicttstrain/> | See URL |
+| `ar_JO-kareem-medium` | <https://github.com/AliMokhammad/arabicttstrain/> | See URL |
+| `bg_BG-dimitar-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `ca_ES-upc_ona-medium` | <https://collectivat.cat/asr#upc-festcat-tts-corpora> | CC BY-SA 3.0 ES |
+| `cs_CZ-jirka-low` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `cs_CZ-jirka-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `cy_GB-bu_tts-medium` | <https://huggingface.co/datasets/techiaith/bu-tts-cy-en> | CC-BY |
+| `da_DK-talesyntese-medium` | <https://www.nb.no/sprakbanken/en/resource-catalogue/oai-nb-no-sbr-21/> | CC0 |
+| `de_DE-karlsson-low` | <https://www.caito.de/2019/01/03/the-m-ailabs-speech-dataset/> | See URL |
+| `de_DE-kerstin-low` | <https://github.com/rhasspy/dataset-voice-kerstin> | CC0 |
+| `de_DE-thorsten-high` | <https://github.com/thorstenMueller/Thorsten-Voice> | CC0 |
+| `de_DE-thorsten-low` | <https://github.com/thorstenMueller/Thorsten-Voice> | CC0 |
+| `de_DE-thorsten-medium` | <https://github.com/thorstenMueller/Thorsten-Voice> | CC0 |
+| `el_GR-rapunzelina-low` | <https://www.kaggle.com/datasets/bryanpark/greek-single-speaker-speech-dataset> | CC0 |
+| `en_GB-alba-medium` | <https://datashare.ed.ac.uk/handle/10283/3270> | https://creativecommons.org/licenses/by/4.0/ |
+| `en_GB-jenny_dioco-medium` | <https://github.com/dioco-group/jenny-tts-dataset> | See URL |
+| `en_GB-southern_english_female-low` | <http://www.openslr.org/83/> | CC-BY-SA 4.0 International |
+| `en_US-joe-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `en_US-kathleen-low` | <https://github.com/rhasspy/dataset-voice-kathleen> | CC0 |
+| `es_ES-davefx-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `es_ES-mls_10246-low` | <http://www.openslr.org/94/> | CC BY 4.0 |
+| `es_ES-mls_9972-low` | <http://www.openslr.org/94/> | CC BY 4.0 |
+| `es_ES-sharvard-medium` | <https://datashare.ed.ac.uk/handle/10283/574> | http://creativecommons.org/licenses/by/3.0/ |
+| `es_MX-ald-medium` | <https://huggingface.co/datasets/rmcpantoja/Ald_Mexican_Spanish_speech_dataset> | http://unlicense.org |
+| `fa_IR-amir-medium` | <https://datacula.com/tts-databases> | CC0 |
+| `fa_IR-ganji-medium` | <https://tts.datacula.com/> | CC0 |
+| `fa_IR-ganji_adabi-medium` | <https://tts.datacula.com/> | CC0 |
+| `fa_IR-gyro-medium` | <https://github.com/gyroing> | See URL |
+| `fa_IR-reza_ibrahim-medium` | <https://huggingface.co/datasets/mah92/Hedayatfar-Persian-Quran-Audio-Dataset> · <https://huggingface.co/datasets/mah92/Ibrahim-Walk-English-Quran-Audio-Dataset> | CC0 |
+| `fi_FI-harri-low` | <https://www.kaggle.com/bryanpark/finnish-single-speaker-speech-dataset> | CC0 |
+| `fi_FI-harri-medium` | <https://www.kaggle.com/bryanpark/finnish-single-speaker-speech-dataset> | CC0 |
+| `fr_FR-gilles-low` | <https://www.kaggle.com/datasets/bryanpark/french-single-speaker-speech-dataset> | CC0 |
+| `fr_FR-siwis-low` | <https://datashare.is.ed.ac.uk/handle/10283/2353> | CC-BY 4.0 |
+| `fr_FR-siwis-medium` | <https://datashare.is.ed.ac.uk/handle/10283/2353> | CC-BY 4.0 |
+| `hi_IN-rohan-medium` | <https://www.iitm.ac.in/donlab/indictts> | https://www.iitm.ac.in/donlab/indictts/downloads/license.pdf |
+| `hu_HU-anna-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `hu_HU-berta-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `hu_HU-imre-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `id_ID-news_tts-medium` | <https://www.kaggle.com/code/mpwolke/indic-tts-malayalam-speech-corpus> | See URL |
+| `it_IT-paola-medium` | <https://huggingface.co/datasets/paolapersico1/Voice-Dataset-Italian> | See URL |
+| `ka_GE-natia-medium` | <http://github.com/Olga-Yakovleva/RHVoice> | See LICENSE file |
+| `ml_IN-arjun-medium` | <https://www.kaggle.com/code/mpwolke/indic-tts-malayalam-speech-corpus> | See URL |
+| `ml_IN-meera-medium` | <https://www.kaggle.com/code/mpwolke/indic-tts-malayalam-speech-corpus> | See URL |
+| `ne_NP-google-medium` | <http://www.openslr.org/43/> | CC-BY-SA-4.0 International |
+| `nl_BE-nathalie-medium` | <https://github.com/rhasspy/dataset-voice-nathalie> | CC0 |
+| `nl_NL-mls_5809-low` | <http://www.openslr.org/94/> | CC BY 4.0 |
+| `nl_NL-mls_7432-low` | <http://www.openslr.org/94/> | CC BY 4.0 |
+| `no_NO-talesyntese-medium` | <https://www.nb.no/sprakbanken/en/resource-catalogue/oai-nb-no-sbr-15/> | CC0 |
+| `pl_PL-darkman-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `pl_PL-gosia-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `pl_PL-mc_speech-medium` | <https://www.kaggle.com/datasets/czyzi0/the-mc-speech-dataset> | CC0 |
+| `pl_PL-mls_6892-low` | <http://www.openslr.org/94/> | CC BY 4.0 |
+| `pt_BR-edresson-low` | <https://github.com/Edresson/TTS-Portuguese-Corpus> | CC BY 4.0 |
+| `pt_BR-faber-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `ro_RO-mihai-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `ru_RU-denis-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `ru_RU-dmitri-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `ru_RU-irina-medium` | <https://github.com/RHVoice/RHVoice> | Unknown |
+| `sk_SK-lili-medium` | <https://github.com/OHF-Voice/voice-datasets> | CC0 |
+| `sw_CD-lanfrica-medium` | <https://lanfrica.com/record/kiswahili-tts-dataset> | See URL |
+| `te_IN-maya-medium` | <https://www.iitm.ac.in/donlab/indictts> | https://www.iitm.ac.in/donlab/indictts/downloads/license.pdf |
+| `vi_VN-25hours_single-low` | <https://github.com/TensorSpeech/TensorFlowASR/blob/main/README.md#vietnamese> | Unknown |
+| `vi_VN-vais1000-medium` | <https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus> | https://creativecommons.org/licenses/by/4.0/ |
+| `zh_CN-huayan-medium` | <https://github.com/PlayVoice/HuaYan_TTS> | Unknown |
+| `zh_CN-huayan-x_low` | <https://github.com/PlayVoice/HuaYan_TTS> | Unknown |
+
+## Licencia del dataset M-AILABS (Eva K, Riccardo; y Karlsson, retirada)
+
+Copyright (c) 2017-2019 by the original creators @ M-AILABS, with the following license:
+Redistribution and use in any form, including any commercial use, with or without
+modification are permitted provided that the following conditions are met: (1)
+Redistributions of source data must retain the above copyright notice, this list of
+conditions and the following disclaimer. (2) Neither the name of the copyright holder nor
+the names of its contributors may be used to endorse or promote products derived from this
+downloaded data, source-code or binary-code without specific prior written permission.
+THIS DATA IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR
+TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE and/or DATA, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+La fuente de cada licencia (el `MODEL_CARD` correspondiente) está en
+`VOICE_LICENSES` (`src/engine/packs/packCatalog.ts`). El test
+`src/engine/packs/voiceLicenses.test.ts` exige que cada voz del catálogo tenga aquí su
+entrada y un SPDX permitido.
