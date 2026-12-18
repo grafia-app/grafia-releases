@@ -1,0 +1,5 @@
+{
+    "version": "1.0.8",
+    "url": "https://github.com/grafia-app/grafia-releases/releases/download/local-v1.0.8/Grafia.Local_1.0.8_x64-setup.exe",
+    "notes": "Grafia Local 1.0.8: modelos favoritos en la Galería, nueva sección «API» con ejemplos para usar el motor desde tus programas, instalación de modelos de texto por URL y perfiles de carga en Servicios. Instalar un modelo de música, vídeo o imagen instala ya también su motor. A partir de esta versión las actualizaciones se descargan e instalan desde la propia app, sin pasar por la web."
+}

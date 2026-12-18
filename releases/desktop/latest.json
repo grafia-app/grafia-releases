@@ -1,0 +1,11 @@
+{
+    "version": "1.2.13",
+    "notes": "Arreglos en copias de seguridad y media en Android, deshacer del agente más seguro y mejor voz de Grafia Local en textos largos.",
+    "pub_date": "2026-12-18T15:35:46Z",
+    "platforms": {
+        "windows-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURnVzZWY5aGMvSWcrd3Q1R3NEVXZ1UHNWYnpLMmV5WisraGttbjQzS1dkWnZjRzhFalZqQVM1dFNZQkFIYjhicDlZcG9HWFprb1lUdjFnTUJIcVhJWDRZZEM3NHFrMEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA2NzQ5CWZpbGU6R3JhZmlhIE5vdGVzXzEuMi4xM194NjQtc2V0dXAubnNpcy56aXAJdmVyc2lvbjoxLjIuMTMKbVoycWltYUh1V3FoOGF2Qm1hTmhhQnhQeWM4clc1NVZXSGl6NHN2bGZnS2tSU2VsQ3BaY2dxanZFb0lKQ1ozMFQvSHJnMUtWWHJHNWtNbUlDeFU2Q2c9PQo=",
+            "url": "https://github.com/grafia-app/grafia-releases/releases/download/v1.2.13/Grafia.Notes_1.2.13_x64-setup.nsis.zip"
+        }
+    }
+}

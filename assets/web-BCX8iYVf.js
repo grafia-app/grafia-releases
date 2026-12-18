@@ -1,0 +1,1 @@
+import{aj as t}from"./index-CDcLQ7kd.js";import"./vendor-react-CWCYi7U0.js";import"./vendor-ai-providers-C6l8kOMJ.js";import"./vendor-i18n-Bu28bFjk.js";import"./vendor-icons-27T1O9YG.js";import"./vendor-rxdb-BAQ10EiC.js";class c extends t{constructor(){super()}async checkSendIntentReceived(){return{title:""}}finish(){}}export{c as SendIntentWeb};

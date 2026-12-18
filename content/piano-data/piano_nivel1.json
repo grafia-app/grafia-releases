@@ -1,0 +1,3936 @@
+{
+    "level": {
+        "id": "nivel-1",
+        "titleKey": "piano.levels.nivel_1.title",
+        "descriptionKey": "piano.levels.nivel_1.description",
+        "lessons": [
+            {
+                "id": "L41",
+                "order": 41,
+                "titleKey": "n1.l41.title",
+                "summaryKey": "n1.l41.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 12,
+                "tags": ["teoria", "intervalos", "semitonos", "tonos", "repaso"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l41.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l41.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p4"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l41.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l41.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p6"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l41.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p8"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L41_tone_semitone.png",
+                        "captionKey": "n1.l41.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l41.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p10"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p11"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l41.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p12"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l41.tip2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l41.h7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p13"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p14"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l41.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l41.h8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l41.p15"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L41_intervals",
+                        "file": "exercises/nivel_1/L41_tone_semitone_practice.musicxml",
+                        "descriptionKey": "n1.l41.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L42",
+                "order": 42,
+                "titleKey": "n1.l42.title",
+                "summaryKey": "n1.l42.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 12,
+                "tags": ["alteraciones", "sostenidos", "teoria", "teclas negras"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l42.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p3"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l42.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L42_sharps.png",
+                        "captionKey": "n1.l42.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l42.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l42.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l42.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l42.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l42.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p10"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p11"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l42.tip2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l42.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l42.p12"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L42_sharps",
+                        "file": "exercises/nivel_1/L42_sharps_practice.musicxml",
+                        "descriptionKey": "n1.l42.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L43",
+                "order": 43,
+                "titleKey": "n1.l43.title",
+                "summaryKey": "n1.l43.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 12,
+                "tags": ["alteraciones", "bemoles", "teoria", "teclas negras", "enarmonia"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l43.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p3"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l43.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p5"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l43.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l43.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p6"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L43_flats.png",
+                        "captionKey": "n1.l43.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l43.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l43.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l43.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p10"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p11"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l43.tip2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l43.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l43.p12"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L43_flats",
+                        "file": "exercises/nivel_1/L43_flats_practice.musicxml",
+                        "descriptionKey": "n1.l43.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L44",
+                "order": 44,
+                "titleKey": "n1.l44.title",
+                "summaryKey": "n1.l44.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 12,
+                "tags": ["lectura", "alteraciones", "accidentales", "reglas", "teoria"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l44.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l44.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p4"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l44.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p6"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L44_accidentals_notation.png",
+                        "captionKey": "n1.l44.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l44.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p8"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l44.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l44.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l44.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l44.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p11"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p12"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l44.h7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l44.p13"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L44_accidentals",
+                        "file": "exercises/nivel_1/L44_accidentals_reading.musicxml",
+                        "descriptionKey": "n1.l44.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L45",
+                "order": 45,
+                "titleKey": "n1.l45.title",
+                "summaryKey": "n1.l45.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 12,
+                "tags": ["alteraciones", "becuadro", "natural", "lectura", "teoria"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l45.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l45.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L45_natural.png",
+                        "captionKey": "n1.l45.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l45.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l45.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l45.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l45.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l45.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p10"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p11"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l45.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l45.p12"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L45_natural",
+                        "file": "exercises/nivel_1/L45_natural_practice.musicxml",
+                        "descriptionKey": "n1.l45.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L46",
+                "order": 46,
+                "titleKey": "n1.l46.title",
+                "summaryKey": "n1.l46.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 12,
+                "tags": ["teoria", "enarmonia", "alteraciones", "ortografia musical"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l46.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l46.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L46_enharmonic.png",
+                        "captionKey": "n1.l46.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l46.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p6"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l46.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p8"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l46.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l46.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l46.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l46.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l46.p11"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L46_enharmonic",
+                        "file": "exercises/nivel_1/L46_enharmonic_recognition.musicxml",
+                        "descriptionKey": "n1.l46.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L47",
+                "order": 47,
+                "titleKey": "n1.l47.title",
+                "summaryKey": "n1.l47.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 15,
+                "tags": ["lectura", "pentagrama", "lineas adicionales", "do central"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l47.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l47.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L47_ledger_lines.png",
+                        "captionKey": "n1.l47.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l47.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l47.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l47.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l47.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l47.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l47.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L47_ledger",
+                        "file": "exercises/nivel_1/L47_ledger_lines_reading.musicxml",
+                        "descriptionKey": "n1.l47.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L48",
+                "order": 48,
+                "titleKey": "n1.l48.title",
+                "summaryKey": "n1.l48.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 15,
+                "tags": ["tecnica", "escala", "cromatica", "sostenidos", "digitacion"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l48.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l48.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L48_chromatic_ascending.png",
+                        "captionKey": "n1.l48.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l48.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p6"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l48.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p8"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l48.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l48.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l48.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l48.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l48.p11"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L48_chromatic_up",
+                        "file": "exercises/nivel_1/L48_chromatic_ascending.musicxml",
+                        "descriptionKey": "n1.l48.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L49",
+                "order": 49,
+                "titleKey": "n1.l49.title",
+                "summaryKey": "n1.l49.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 15,
+                "tags": ["tecnica", "escala", "cromatica", "bemoles", "digitacion"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l49.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l49.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L49_chromatic_descending.png",
+                        "captionKey": "n1.l49.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l49.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p6"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l49.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p8"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l49.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l49.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l49.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l49.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l49.p11"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L49_chromatic_down",
+                        "file": "exercises/nivel_1/L49_chromatic_descending.musicxml",
+                        "descriptionKey": "n1.l49.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L50",
+                "order": 50,
+                "titleKey": "n1.l50.title",
+                "summaryKey": "n1.l50.summary",
+                "moduleId": "mod_1",
+                "estimatedMin": 15,
+                "tags": ["lectura", "teoria", "alteraciones", "reglas avanzadas", "ligaduras"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l50.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l50.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L50_accidental_rules.png",
+                        "captionKey": "n1.l50.img1_caption"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l50.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l50.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l50.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l50.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p10"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p11"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l50.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p12"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L50_accidental_octaves",
+                        "file": "exercises/nivel_1/L50_accidental_octaves.musicxml",
+                        "descriptionKey": "n1.l50.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l50.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l50.p13"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "song_L50_cucaracha",
+                        "file": "exercises/nivel_1/Song_La_Cucaracha.musicxml",
+                        "descriptionKey": "n1.l50.ex2_desc",
+                        "requiredAccuracy": 0.8,
+                        "viewMode": 2,
+                        "practiceMode": 2
+                    }
+                ]
+            },
+            {
+                "id": "L51",
+                "order": 51,
+                "titleKey": "n1.l51.title",
+                "summaryKey": "n1.l51.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 12,
+                "tags": ["teoria", "armonia", "intervalos", "melodia"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l51.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l51.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L51_intervals_intro.png",
+                        "captionKey": "n1.l51.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l51.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p8"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l51.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l51.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l51.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l51.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l51.p11"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L51_intervals",
+                        "file": "exercises/nivel_1/L51_intervals_intro.musicxml",
+                        "descriptionKey": "n1.l51.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L52",
+                "order": 52,
+                "titleKey": "n1.l52.title",
+                "summaryKey": "n1.l52.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 12,
+                "tags": ["teoria", "lectura", "intervalos", "numeracion"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l52.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l52.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l52.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l52.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l52.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l52.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L52_interval_numbers.png",
+                        "captionKey": "n1.l52.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l52.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l52.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l52.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l52.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l52.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l52.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l52.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l52.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l52.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l52.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L52_naming",
+                        "file": "exercises/nivel_1/L52_interval_numbers.musicxml",
+                        "descriptionKey": "n1.l52.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L53",
+                "order": 53,
+                "titleKey": "n1.l53.title",
+                "summaryKey": "n1.l53.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 15,
+                "tags": ["teoria", "oido", "intervalos", "mayor", "menor"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l53.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l53.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L53_major_minor.png",
+                        "captionKey": "n1.l53.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l53.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l53.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l53.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l53.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l53.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l53.p11"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L53_maj_min",
+                        "file": "exercises/nivel_1/L53_major_minor_intervals.musicxml",
+                        "descriptionKey": "n1.l53.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L54",
+                "order": 54,
+                "titleKey": "n1.l54.title",
+                "summaryKey": "n1.l54.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 12,
+                "tags": ["teoria", "intervalos", "perfectos", "justos"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l54.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l54.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l54.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l54.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l54.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l54.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L54_perfect.png",
+                        "captionKey": "n1.l54.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l54.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l54.p5"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l54.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l54.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l54.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l54.p7"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l54.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l54.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l54.p8"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L54_perfect",
+                        "file": "exercises/nivel_1/L54_perfect_intervals.musicxml",
+                        "descriptionKey": "n1.l54.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L55",
+                "order": 55,
+                "titleKey": "n1.l55.title",
+                "summaryKey": "n1.l55.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 15,
+                "tags": ["teoria", "acordes", "triadas", "armonia"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l55.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l55.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L55_triad_structure.png",
+                        "captionKey": "n1.l55.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l55.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l55.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l55.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l55.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l55.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L55_triads",
+                        "file": "exercises/nivel_1/L55_triad_intro.musicxml",
+                        "descriptionKey": "n1.l55.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l55.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l55.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "song_l55",
+                        "file": "exercises/nivel_1/Song_Greensleeves.musicxml",
+                        "descriptionKey": "n1.l55.ex2_desc",
+                        "requiredAccuracy": 0.8,
+                        "viewMode": 2,
+                        "practiceMode": 2
+                    }
+                ]
+            },
+            {
+                "id": "L56",
+                "order": 56,
+                "titleKey": "n1.l56.title",
+                "summaryKey": "n1.l56.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 12,
+                "tags": ["acordes", "triadas", "mayor", "armonia"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l56.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l56.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L56_major_triad.png",
+                        "captionKey": "n1.l56.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l56.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l56.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l56.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l56.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l56.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l56.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L56_major_triad",
+                        "file": "exercises/nivel_1/L56_major_triads.musicxml",
+                        "descriptionKey": "n1.l56.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L57",
+                "order": 57,
+                "titleKey": "n1.l57.title",
+                "summaryKey": "n1.l57.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 12,
+                "tags": ["acordes", "triadas", "menor", "armonia"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l57.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l57.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l57.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l57.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l57.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l57.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L57_minor_triad.png",
+                        "captionKey": "n1.l57.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l57.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l57.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l57.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l57.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l57.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l57.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l57.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l57.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l57.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l57.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L57_minor_triad",
+                        "file": "exercises/nivel_1/L57_minor_triads.musicxml",
+                        "descriptionKey": "n1.l57.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L58",
+                "order": 58,
+                "titleKey": "n1.l58.title",
+                "summaryKey": "n1.l58.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 12,
+                "tags": ["acordes", "triadas", "disminuido", "tritono"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l58.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l58.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L58_diminished_triad.png",
+                        "captionKey": "n1.l58.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l58.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l58.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l58.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l58.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l58.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l58.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L58_diminished",
+                        "file": "exercises/nivel_1/L58_diminished_triads.musicxml",
+                        "descriptionKey": "n1.l58.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L59",
+                "order": 59,
+                "titleKey": "n1.l59.title",
+                "summaryKey": "n1.l59.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 12,
+                "tags": ["acordes", "triadas", "aumentado", "simetria"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l59.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l59.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L59_augmented_triad.png",
+                        "captionKey": "n1.l59.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l59.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l59.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l59.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l59.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l59.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l59.p11"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L59_augmented",
+                        "file": "exercises/nivel_1/L59_augmented_triads.musicxml",
+                        "descriptionKey": "n1.l59.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L60",
+                "order": 60,
+                "titleKey": "n1.l60.title",
+                "summaryKey": "n1.l60.summary",
+                "moduleId": "mod_2",
+                "estimatedMin": 12,
+                "tags": ["acordes", "inversiones", "teoria", "estado fundamental"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l60.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l60.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L60_root_position.png",
+                        "captionKey": "n1.l60.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l60.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l60.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l60.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l60.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l60.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L60_root_pos",
+                        "file": "exercises/nivel_1/L60_root_position.musicxml",
+                        "descriptionKey": "n1.l60.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l60.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l60.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "song_l60",
+                        "file": "exercises/nivel_1/Song_Minuet_G.musicxml",
+                        "descriptionKey": "n1.l60.ex2_desc",
+                        "requiredAccuracy": 0.8,
+                        "viewMode": 2,
+                        "practiceMode": 2
+                    }
+                ]
+            },
+            {
+                "id": "L61",
+                "order": 61,
+                "titleKey": "n1.l61.title",
+                "summaryKey": "n1.l61.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 15,
+                "tags": ["ritmo", "lectura", "semicorcheas", "subdivision"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l61.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l61.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l61.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l61.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l61.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l61.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L61_sixteenth_note.png",
+                        "captionKey": "n1.l61.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l61.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l61.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l61.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l61.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l61.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l61.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l61.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l61.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l61.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l61.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L61_sixteenths",
+                        "file": "exercises/nivel_1/L61_sixteenth_notes.musicxml",
+                        "descriptionKey": "n1.l61.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L62",
+                "order": 62,
+                "titleKey": "n1.l62.title",
+                "summaryKey": "n1.l62.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 15,
+                "tags": ["ritmo", "lectura", "subdivision", "galopa"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l62.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l62.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l62.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l62.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l62.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l62.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L62_subdivision_patterns.png",
+                        "captionKey": "n1.l62.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l62.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l62.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l62.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l62.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l62.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l62.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l62.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l62.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l62.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l62.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L62_subdivision",
+                        "file": "exercises/nivel_1/L62_advanced_subdivision.musicxml",
+                        "descriptionKey": "n1.l62.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L63",
+                "order": 63,
+                "titleKey": "n1.l63.title",
+                "summaryKey": "n1.l63.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 15,
+                "tags": ["ritmo", "puntillo", "lectura", "saltillo"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l63.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l63.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l63.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l63.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l63.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l63.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L63_dotted_rhythms.png",
+                        "captionKey": "n1.l63.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l63.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l63.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l63.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l63.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l63.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l63.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l63.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l63.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l63.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l63.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L63_dotted",
+                        "file": "exercises/nivel_1/L63_dotted_rhythms.musicxml",
+                        "descriptionKey": "n1.l63.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L64",
+                "order": 64,
+                "titleKey": "n1.l64.title",
+                "summaryKey": "n1.l64.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 15,
+                "tags": ["ritmo", "teoria", "compas", "6/8", "compuesto"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l64.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l64.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l64.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l64.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l64.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l64.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L64_compound_time.png",
+                        "captionKey": "n1.l64.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l64.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l64.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l64.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l64.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l64.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l64.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l64.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l64.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l64.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l64.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L64_compound",
+                        "file": "exercises/nivel_1/L64_compound_meter.musicxml",
+                        "descriptionKey": "n1.l64.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L65",
+                "order": 65,
+                "titleKey": "n1.l65.title",
+                "summaryKey": "n1.l65.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 15,
+                "tags": ["ritmo", "tresillo", "irregulares", "swing"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l65.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l65.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L65_triplet.png",
+                        "captionKey": "n1.l65.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l65.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l65.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l65.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l65.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l65.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L65_triplets",
+                        "file": "exercises/nivel_1/L65_triplets.musicxml",
+                        "descriptionKey": "n1.l65.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l65.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l65.p11"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "song_l65",
+                        "file": "exercises/nivel_1/Song_March_D.musicxml",
+                        "descriptionKey": "n1.l65.ex2_desc",
+                        "requiredAccuracy": 0.8,
+                        "viewMode": 2,
+                        "practiceMode": 2
+                    }
+                ]
+            },
+            {
+                "id": "L66",
+                "order": 66,
+                "titleKey": "n1.l66.title",
+                "summaryKey": "n1.l66.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 12,
+                "tags": ["teoria", "tempo", "terminos", "velocidad"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l66.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l66.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l66.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l66.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l66.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l66.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L66_tempo_terms.png",
+                        "captionKey": "n1.l66.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l66.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l66.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l66.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l66.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l66.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l66.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l66.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l66.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l66.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l66.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L66_tempo",
+                        "file": "exercises/nivel_1/L66_tempo_terms.musicxml",
+                        "descriptionKey": "n1.l66.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L67",
+                "order": 67,
+                "titleKey": "n1.l67.title",
+                "summaryKey": "n1.l67.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 15,
+                "tags": ["dinamica", "expresion", "tecnica", "crescendo"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l67.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l67.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L67_dynamics_hairpins.png",
+                        "captionKey": "n1.l67.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l67.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l67.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l67.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l67.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l67.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l67.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L67_dynamics",
+                        "file": "exercises/nivel_1/L67_dynamics_changes.musicxml",
+                        "descriptionKey": "n1.l67.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L68",
+                "order": 68,
+                "titleKey": "n1.l68.title",
+                "summaryKey": "n1.l68.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 15,
+                "tags": ["tecnica", "articulacion", "expresion", "legato", "staccato"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l68.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l68.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p5"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l68.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p8"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L68_legato_staccato.png",
+                        "captionKey": "n1.l68.img1_caption"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l68.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l68.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l68.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l68.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l68.p11"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L68_articulation",
+                        "file": "exercises/nivel_1/L68_articulation.musicxml",
+                        "descriptionKey": "n1.l68.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L69",
+                "order": 69,
+                "titleKey": "n1.l69.title",
+                "summaryKey": "n1.l69.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 12,
+                "tags": ["teoria", "expresion", "terminos", "caracter"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l69.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l69.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L69_character_terms.png",
+                        "captionKey": "n1.l69.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l69.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l69.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l69.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l69.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l69.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l69.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L69_character",
+                        "file": "exercises/nivel_1/L69_expression_terms.musicxml",
+                        "descriptionKey": "n1.l69.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L70",
+                "order": 70,
+                "titleKey": "n1.l70.title",
+                "summaryKey": "n1.l70.summary",
+                "moduleId": "mod_3",
+                "estimatedMin": 12,
+                "tags": ["lectura", "teoria", "estructura", "repeticiones"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l70.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l70.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L70_repeat_signs.png",
+                        "captionKey": "n1.l70.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l70.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p6"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l70.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p8"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l70.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l70.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l70.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l70.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p11"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L70_repeats",
+                        "file": "exercises/nivel_1/L70_repeat_signs.musicxml",
+                        "descriptionKey": "n1.l70.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l70.h7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l70.p12"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "song_l70",
+                        "file": "exercises/nivel_1/Song_London_Bridge.musicxml",
+                        "descriptionKey": "n1.l70.ex2_desc",
+                        "requiredAccuracy": 0.8,
+                        "viewMode": 2,
+                        "practiceMode": 2
+                    }
+                ]
+            },
+            {
+                "id": "L71",
+                "order": 71,
+                "titleKey": "n1.l71.title",
+                "summaryKey": "n1.l71.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 12,
+                "tags": ["escala", "sol mayor", "teoria", "armadura"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l71.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l71.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l71.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l71.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l71.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l71.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L71_g_major_scale.png",
+                        "captionKey": "n1.l71.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l71.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l71.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l71.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l71.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l71.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l71.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l71.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l71.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l71.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l71.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L71_g_major",
+                        "file": "exercises/nivel_1/L71_g_major_scale.musicxml",
+                        "descriptionKey": "n1.l71.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L72",
+                "order": 72,
+                "titleKey": "n1.l72.title",
+                "summaryKey": "n1.l72.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 15,
+                "tags": ["tecnica", "escala", "mano derecha", "cruce"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l72.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l72.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l72.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l72.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l72.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l72.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L72_thumb_cross_rh.png",
+                        "captionKey": "n1.l72.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l72.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l72.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l72.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l72.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l72.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l72.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l72.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l72.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l72.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l72.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L72_crossing",
+                        "file": "exercises/nivel_1/L72_scale_technique_rh.musicxml",
+                        "descriptionKey": "n1.l72.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L73",
+                "order": 73,
+                "titleKey": "n1.l73.title",
+                "summaryKey": "n1.l73.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 15,
+                "tags": ["tecnica", "escala", "mano izquierda", "cruce"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l73.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l73.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l73.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l73.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l73.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l73.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L73_finger_cross_lh.png",
+                        "captionKey": "n1.l73.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l73.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l73.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l73.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l73.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l73.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l73.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l73.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l73.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l73.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l73.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L73_lh_crossing",
+                        "file": "exercises/nivel_1/L73_scale_technique_lh.musicxml",
+                        "descriptionKey": "n1.l73.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L74",
+                "order": 74,
+                "titleKey": "n1.l74.title",
+                "summaryKey": "n1.l74.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 12,
+                "tags": ["escala", "fa mayor", "teoria", "armadura", "bemol"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l74.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l74.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l74.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l74.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l74.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l74.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L74_f_major_scale.png",
+                        "captionKey": "n1.l74.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l74.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l74.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l74.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l74.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l74.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l74.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l74.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l74.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l74.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l74.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L74_f_major",
+                        "file": "exercises/nivel_1/L74_f_major_scale.musicxml",
+                        "descriptionKey": "n1.l74.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L75",
+                "order": 75,
+                "titleKey": "n1.l75.title",
+                "summaryKey": "n1.l75.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 12,
+                "tags": ["tecnica", "digitacion", "fa mayor", "escala"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l75.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l75.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p4"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L75_f_major_fingering.png",
+                        "captionKey": "n1.l75.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l75.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p6"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l75.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l75.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l75.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l75.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L75_fingering",
+                        "file": "exercises/nivel_1/L75_f_major_fingering.musicxml",
+                        "descriptionKey": "n1.l75.ex1_desc",
+                        "requiredAccuracy": 0.95,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l75.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l75.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "song_l75",
+                        "file": "exercises/nivel_1/Song_This_Old_Man.musicxml",
+                        "descriptionKey": "n1.l75.ex2_desc",
+                        "requiredAccuracy": 0.8,
+                        "viewMode": 2,
+                        "practiceMode": 2
+                    }
+                ]
+            },
+            {
+                "id": "L76",
+                "order": 76,
+                "titleKey": "n1.l76.title",
+                "summaryKey": "n1.l76.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 15,
+                "tags": ["teoria", "acordes", "sol mayor", "progresion"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l76.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l76.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l76.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l76.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l76.p3"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L76_g_major_triads.png",
+                        "captionKey": "n1.l76.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l76.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l76.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l76.p5"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l76.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l76.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l76.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l76.p7"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l76.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l76.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l76.p8"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L76_triads",
+                        "file": "exercises/nivel_1/L76_g_major_triads.musicxml",
+                        "descriptionKey": "n1.l76.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L77",
+                "order": 77,
+                "titleKey": "n1.l77.title",
+                "summaryKey": "n1.l77.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 15,
+                "tags": ["acompanamiento", "patrones", "mano izquierda", "f58"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l77.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l77.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L77_pattern_f58.png",
+                        "captionKey": "n1.l77.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l77.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l77.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l77.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l77.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l77.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l77.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L77_f58",
+                        "file": "exercises/nivel_1/L77_f58_pattern.musicxml",
+                        "descriptionKey": "n1.l77.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L78",
+                "order": 78,
+                "titleKey": "n1.l78.title",
+                "summaryKey": "n1.l78.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 15,
+                "tags": ["acompanamiento", "octavas", "tecnica", "f58"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l78.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l78.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L78_f58_octaves.png",
+                        "captionKey": "n1.l78.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l78.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l78.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l78.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p8"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p9"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l78.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l78.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l78.p10"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L78_octave_bass",
+                        "file": "exercises/nivel_1/L78_f58_dynamics.musicxml",
+                        "descriptionKey": "n1.l78.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L79",
+                "order": 79,
+                "titleKey": "n1.l79.title",
+                "summaryKey": "n1.l79.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 15,
+                "tags": ["acompanamiento", "alberti", "clasico", "patron"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l79.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l79.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l79.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l79.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l79.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l79.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l79.p5"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L79_alberti_bass.png",
+                        "captionKey": "n1.l79.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l79.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l79.p6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l79.p7"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l79.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l79.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l79.p8"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l79.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l79.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l79.p9"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L79_alberti",
+                        "file": "exercises/nivel_1/L79_alberti_bass.musicxml",
+                        "descriptionKey": "n1.l79.ex1_desc",
+                        "requiredAccuracy": 0.85,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    }
+                ]
+            },
+            {
+                "id": "L80",
+                "order": 80,
+                "titleKey": "n1.l80.title",
+                "summaryKey": "n1.l80.summary",
+                "moduleId": "mod_4",
+                "estimatedMin": 25,
+                "tags": ["integracion", "repertorio", "examen", "final"],
+                "content": [
+                    {
+                        "type": "header",
+                        "textKey": "n1.l80.h1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p1"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p2"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l80.h2"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p6"
+                    },
+                    {
+                        "type": "image",
+                        "source": "/piano/images/L80_integration_score.png",
+                        "captionKey": "n1.l80.img1_caption"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l80.h3"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p7"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p8"
+                    },
+                    {
+                        "type": "tip",
+                        "textKey": "n1.l80.tip1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l80.h4"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p9"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p10"
+                    },
+                    {
+                        "type": "warning",
+                        "textKey": "n1.l80.warn1"
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l80.h5"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p11"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p12"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "ex_L80_final",
+                        "file": "exercises/nivel_1/L80_pattern_integration.musicxml",
+                        "descriptionKey": "n1.l80.ex1_desc",
+                        "requiredAccuracy": 0.9,
+                        "viewMode": 2,
+                        "practiceMode": 3
+                    },
+                    {
+                        "type": "header",
+                        "textKey": "n1.l80.h6"
+                    },
+                    {
+                        "type": "paragraph",
+                        "textKey": "n1.l80.p13"
+                    },
+                    {
+                        "type": "exercise_ref",
+                        "exerciseId": "song_l80",
+                        "file": "exercises/nivel_1/Song_Canon_D.musicxml",
+                        "descriptionKey": "n1.l80.ex2_desc",
+                        "requiredAccuracy": 0.8,
+                        "viewMode": 2,
+                        "practiceMode": 2
+                    }
+                ]
+            }
+        ]
+    }
+}

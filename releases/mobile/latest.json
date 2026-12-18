@@ -1,0 +1,7 @@
+{
+  "version": "1.2.13",
+  "minVersion": "1.0.0",
+  "notes": "Arreglos en copias de seguridad y media en Android, deshacer del agente más seguro y mejor voz de Grafia Local en textos largos.",
+  "android": "https://play.google.com/store/apps/details?id=garden.grafia.app",
+  "ios": ""
+}
