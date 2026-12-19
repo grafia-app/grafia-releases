@@ -1,0 +1,11 @@
+{
+    "version": "1.2.14",
+    "notes": "PIN opcional al abrir la app (Ajustes → Seguridad) en Windows y Android, y base de escritorio actualizada (Tauri 2.13).",
+    "pub_date": "2026-12-19T14:46:34Z",
+    "platforms": {
+        "windows-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURnVzZWY5aGMvSXFGRlVSOG1LTGgxT3pWT3ptYXppODFDemd3TVRNK0UwRlVsSVhZczZOaFQycGR1cG1pcmRnWmhCMmVqbStYODNVQ0RxMGpQYmdBakhLMlhOS2pDVmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg4NzA2CWZpbGU6R3JhZmlhIE5vdGVzXzEuMi4xNF94NjQtc2V0dXAubnNpcy56aXAJdmVyc2lvbjoxLjIuMTQKNnh6SjdIa2VlSnVjeG1CVWEzUVFlcDd5Vjc2eDY2QzZQZDRjL2FuZEh2dDFxZStlNzQ4bW5JTFlITVY2bzhVK2R2cm1nQmNsVU55THhoaWJtOXRwQkE9PQo=",
+            "url": "https://github.com/grafia-app/grafia-releases/releases/download/v1.2.14/Grafia.Notes_1.2.14_x64-setup.nsis.zip"
+        }
+    }
+}

@@ -1,0 +1,12 @@
+# Vendored Tesseract.js Artifacts
+# Copied from node_modules to comply with CSP script-src 'self' (no CDN loads)
+# Source: npm registry
+#
+# tesseract.js v7.0.0 — https://www.npmjs.com/package/tesseract.js/v/7.0.0
+# tesseract.js-core v7.0.0 — https://www.npmjs.com/package/tesseract.js-core/v/7.0.0
+#
+# File                                    Source package          SHA256
+tesseract-worker.min.js                   tesseract.js@7.0.0     576b7df7e3393e137e51849357c9adb53fe7ac1bb69bfa06cf3d61520f182c6d
+tesseract-core-relaxedsimd-lstm.js        tesseract.js-core@7.0.0 a37ac78b707e8d5d3d2e532cc3c4e69b04d127ea44a608f1e7de17640402aa5c
+tesseract-core-relaxedsimd-lstm.wasm      tesseract.js-core@7.0.0 7985c92d4c64e7267d24cadffe1b2a1da6bf8aa55fdcaf953fe94fe122a24545
+tesseract-core-relaxedsimd-lstm.wasm.js   tesseract.js-core@7.0.0 861a536cf9ef8e63cb644d57bab39c388f37f7d6b6f60024b741c5f6b39a59b3

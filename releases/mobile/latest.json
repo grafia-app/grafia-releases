@@ -1,0 +1,7 @@
+{
+  "version": "1.2.14",
+  "minVersion": "1.0.0",
+  "notes": "PIN opcional al abrir la app (Ajustes → Seguridad) en Windows y Android, y base de escritorio actualizada (Tauri 2.13).",
+  "android": "https://play.google.com/store/apps/details?id=garden.grafia.app",
+  "ios": ""
+}
