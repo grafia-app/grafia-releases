@@ -1,0 +1,88 @@
+# SPA shell + all HTML routes — must revalidate so deploys don't leave
+# users with a stale `index.html` referencing chunk hashes that no longer
+# exist on the origin (Cloudflare then serves index.html as SPA fallback
+# with `Content-Type: text/html`, breaking module script imports with a
+# MIME error). More specific rules below override for hashed assets.
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Hashed assets.
+#
+# ⚠️ NOT THE LIVE CACHE POLICY SINCE 2026-07-19 — FAIL-CLOSED FALLBACK ONLY.
+# `functions/assets/[[path]].ts` serves these paths now (removed from the
+# `_routes.json` exclude list) and sets `Cache-Control` unconditionally, so the
+# value below NEVER reaches a client while that Function is deployed. The live
+# policy is `ASSET_HIT_CACHE_CONTROL` in `functions/_lib/spaFallbackGuard.ts` —
+# change caching behaviour THERE, not here. `_middleware.ts` supplies COOP/COEP.
+#
+# `no-store` rather than the old `max-age=31536000` (2026-07-20): this block only
+# takes effect when the Function is NOT deployed, and in exactly that state a
+# request for a missing asset receives the SPA shell and this rule would pin that
+# HTML under the asset's URL — the outage, cached for a year. The trade is
+# deliberate and one-sided: with `no-store` a broken deploy costs uncached assets
+# (slow), without it a broken deploy costs a poisoned edge that only a manual
+# "Purge Everything" clears (down). Do NOT "restore" a long TTL here; there is a
+# test asserting its absence.
+#
+# Why a Function: `_headers` matches by REQUEST PATH, not by what was actually
+# served. A request for a not-yet-propagated `/assets/<hash>` hits the SPA
+# fallback and receives `index.html` (Content-Type text/html) — but tagged with
+# THIS rule, so the edge cached that poisoned HTML for a year under the asset's
+# URL. Browsers (HTTP/2/3) then served HTML where JS/CSS should be
+# (`Refused to apply style… MIME text/html`) while curl (HTTP/1.1) still showed
+# the real file, which made it look like the site was fine.
+#
+# Two earlier attempts did not close it: `must-revalidate` on the SPA HTML
+# (2207c5d9), and dropping `immutable` here (#755, after the v1.1.10 outage and
+# rollback to 1.1.9 on 2026-07-15). `must-revalidate` only forces revalidation
+# once an entry is STALE, and with a one-year max-age it never is — so only a
+# manual "Purge Everything" cleared it. Third occurrence: 2026-07-19.
+# The Function now returns 404 + `no-store` for a missing asset, so a bad
+# response cannot be cached at all.
+#
+# COOP/COEP are required on assets (NOT just on HTML): in a cross-origin
+# isolated page (COEP credentialless on HTML), a `type: 'module'` worker script
+# whose response lacks COEP fails to load with a bare ErrorEvent (all fields
+# undefined) — exactly how embedding.worker.ts + whisper.worker.ts regressed in
+# prod despite every code-path fix. `_middleware.ts` now supplies them.
+#
+# CORP `same-origin`: re-enabled 2026-04-25. Previously dropped after a
+# Chromium ORB/CORP heuristic falsely reported "MIME text/html" on
+# `<script type="module" crossorigin>` (commit 23db4a1, 2026-04-20).
+# Root cause is the `crossorigin` attribute on same-origin module tags;
+# the Vite plugin `strip-crossorigin-same-origin` (vite.config.ts) now
+# removes it from build output, so CORP `same-origin` can stay enabled.
+# Restores Spectre defense-in-depth + anti-hotlinking for /assets/.
+# Reference: docs/desarrollo_pro/21-Chromium Network Stack Anomalies.md
+/assets/*
+  Cache-Control: no-store
+  Cross-Origin-Embedder-Policy: credentialless
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+
+# Static brand assets — unhashed. FAIL-CLOSED FALLBACK ONLY, see /assets/* above.
+# `functions/brand/[[path]].ts` is authoritative and sets `Cache-Control` on every
+# response; the live policy is `UNHASHED_HIT_CACHE_CONTROL` in
+# `functions/_lib/spaFallbackGuard.ts`. `no-store` here for the same reason as
+# /assets/*, and it matters just as much despite the milder symptom: a browser
+# discards HTML served as an <img> or a favicon, so a poisoned entry shows a
+# broken logo rather than a blank screen — but the URLs are stable, so it never
+# self-heals on the next deploy.
+/brand/*
+  Cache-Control: no-store
+
+# Polyfill and static JS — unhashed. FAIL-CLOSED FALLBACK ONLY, see /assets/*.
+# `functions/js/[[path]].ts` is authoritative and sets `Cache-Control` on every
+# response; the live policy is `UNHASHED_HIT_CACHE_CONTROL` in
+# `functions/_lib/spaFallbackGuard.ts`. `no-store` here for the same reason as
+# /assets/*. This is the prefix where a poisoned entry hurts most: these URLs are
+# stable for the life of the site and `index.html` loads two of these files
+# directly, so poisoning either one breaks first paint for every visitor.
+/js/*
+  Cache-Control: no-store
+
+# Grafia Local's third-party notices (static copy, see doc 11 §8). The text has
+# non-ASCII names (Müller, Català, scripts of the voice table); without an explicit
+# charset a browser may guess a legacy encoding and show mojibake.
+/local/third-party-notices.txt
+  Content-Type: text/plain; charset=utf-8

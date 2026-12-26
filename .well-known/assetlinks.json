@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "garden.grafia.app",
+      "sha256_cert_fingerprints": [
+        "44:07:16:D3:76:A0:94:25:CC:DB:45:47:B4:11:2C:41:F2:70:17:2D:38:D5:AF:F5:C2:8D:45:CE:A0:7E:7E:90",
+        "14:31:A9:91:33:CB:9C:6C:35:79:B0:C0:C6:BE:4F:EF:E4:E6:24:6D:2E:B8:49:B9:26:B8:6D:B3:42:96:7A:77"
+      ]
+    }
+  }
+]
